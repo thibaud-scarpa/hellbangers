@@ -38,25 +38,6 @@
     }
   },
   {
-    "appleMusicID" : "1616829368",
-    "artworkURL" : "https://is1-ssl.mzstatic.com/image/thumb/Music112/v4/e0/cf/16/e0cf1697-d01d-df45-f5c6-946abd19b945/cover.jpg/{w}x{h}ac.jpg",
-    "country" : {
-      "en" : "France",
-      "fr" : "France"
-    },
-    "dayId" : "2027-06-18",
-    "genreFamily" : "death-grind",
-    "id" : "GENRE",
-    "isHeadliner" : false,
-    "mbid" : "bec760e8-bf58-4f3a-b061-4ab7abdfadbc",
-    "name" : "Kanine",
-    "stageId" : "mainstage-2",
-    "style" : {
-      "en" : "Slam Deathcore",
-      "fr" : "Slam Deathcore"
-    }
-  },
-  {
     "appleMusicID" : "1438418258",
     "artworkURL" : "https://is1-ssl.mzstatic.com/image/thumb/AMCArtistImages221/v4/33/15/9f/33159f7f-86af-84f2-b4a5-44b22de5107a/file_cropped.png/{w}x{h}bb.jpg",
     "country" : {
@@ -2920,6 +2901,25 @@
     "style" : {
       "en" : "Death Metal",
       "fr" : "Death Metal"
+    }
+  },
+  {
+    "appleMusicID" : "1616829368",
+    "artworkURL" : "https://is1-ssl.mzstatic.com/image/thumb/Music112/v4/e0/cf/16/e0cf1697-d01d-df45-f5c6-946abd19b945/cover.jpg/{w}x{h}ac.jpg",
+    "country" : {
+      "en" : "France",
+      "fr" : "France"
+    },
+    "dayId" : "2027-06-18",
+    "genreFamily" : "death-grind",
+    "id" : "kanine",
+    "isHeadliner" : false,
+    "mbid" : "bec760e8-bf58-4f3a-b061-4ab7abdfadbc",
+    "name" : "Kanine",
+    "stageId" : "mainstage-2",
+    "style" : {
+      "en" : "Slam Deathcore",
+      "fr" : "Slam Deathcore"
     }
   },
   {

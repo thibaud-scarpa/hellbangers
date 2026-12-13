@@ -1,6 +1,6 @@
 # Rapport line-up 2027
 
-Généré le 2026-12-13T00:06:01Z.
+Généré le 2026-12-13T00:11:58Z.
 
 ## Résumé
 
@@ -15,7 +15,7 @@ Généré le 2026-12-13T00:06:01Z.
 | Avec famille de genre | 305 / 307 |
 | Avec identifiant Apple Music | 301 / 307 |
 | Avec MBID (MusicBrainz) | 288 / 307 |
-| Recherche Apple Music / MusicBrainz | 1 groupe(s) recherché(s) |
+| Recherche Apple Music / MusicBrainz | aucune (tout vient du cache) |
 | En attente de recherche (relancer l'outil) | 0 |
 
 | Jour | Mainstage 1 | Mainstage 2 | Warzone | Riot | Valley | Abyss | Altar | Forge | Temple | Crypt | Total |
@@ -27,14 +27,19 @@ Généré le 2026-12-13T00:06:01Z.
 
 ## Changements
 
-Première publication : 307 groupes.
+### Ajoutés (1)
+- Kanine — 2027-06-18, mainstage-2
 
-## Avertissements (4)
+### Retirés (1)
+- Kanine — 2027-06-18, mainstage-2
+
+## Avertissements (5)
 
 - VERY SPECIAL GUEST : style absent de l'API
 - VERY SPECIAL GUEST : pays absent de l'API
 - INSIDIAS : style absent de l'API
 - INSIDIAS : pays absent de l'API
+- KANINE : identifiant « GENRE » mal formé dans l'API, « kanine » utilisé à la place
 
 ## Noms à vérifier (1)
 
