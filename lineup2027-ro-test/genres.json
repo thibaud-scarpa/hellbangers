@@ -1,0 +1,114 @@
+[
+  {
+    "id" : "black-metal",
+    "name" : {
+      "en" : "Black Metal",
+      "fr" : "Black Metal"
+    },
+    "order" : 1
+  },
+  {
+    "id" : "death-grind",
+    "name" : {
+      "en" : "Death Metal / Grind",
+      "fr" : "Death Metal / Grind"
+    },
+    "order" : 2
+  },
+  {
+    "id" : "thrash",
+    "name" : {
+      "en" : "Thrash",
+      "fr" : "Thrash"
+    },
+    "order" : 3
+  },
+  {
+    "id" : "doom-stoner-sludge",
+    "name" : {
+      "en" : "Doom / Stoner / Sludge",
+      "fr" : "Doom / Stoner / Sludge"
+    },
+    "order" : 4
+  },
+  {
+    "id" : "heavy-power",
+    "name" : {
+      "en" : "Heavy / Power / Glam",
+      "fr" : "Heavy / Power / Glam"
+    },
+    "order" : 5
+  },
+  {
+    "id" : "hard-rock",
+    "name" : {
+      "en" : "Hard Rock / Rock",
+      "fr" : "Hard Rock / Rock"
+    },
+    "order" : 6
+  },
+  {
+    "id" : "alternative-nu-prog",
+    "name" : {
+      "en" : "Alternative / Nu / Prog Metal",
+      "fr" : "Metal alternatif / Nu / Prog"
+    },
+    "order" : 7
+  },
+  {
+    "id" : "hardcore-metalcore",
+    "name" : {
+      "en" : "Hardcore / Metalcore",
+      "fr" : "Hardcore / Metalcore"
+    },
+    "order" : 8
+  },
+  {
+    "id" : "punk",
+    "name" : {
+      "en" : "Punk",
+      "fr" : "Punk"
+    },
+    "order" : 9
+  },
+  {
+    "id" : "post",
+    "name" : {
+      "en" : "Post-metal / Post-rock / Post-punk",
+      "fr" : "Post-metal / Post-rock / Post-punk"
+    },
+    "order" : 10
+  },
+  {
+    "id" : "folk-pagan",
+    "name" : {
+      "en" : "Folk / Pagan",
+      "fr" : "Folk / Pagan"
+    },
+    "order" : 11
+  },
+  {
+    "id" : "gothic-dark",
+    "name" : {
+      "en" : "Gothic / Dark wave",
+      "fr" : "Gothique / Dark wave"
+    },
+    "order" : 12
+  },
+  {
+    "id" : "industrial-electro",
+    "name" : {
+      "en" : "Industrial / Electro / Hip-hop",
+      "fr" : "Indus / Électro / Hip-hop"
+    },
+    "order" : 13
+  },
+  {
+    "id" : "experimental",
+    "name" : {
+      "en" : "Experimental / Avant-garde",
+      "fr" : "Expérimental / Avant-garde"
+    },
+    "order" : 14
+  }
+]

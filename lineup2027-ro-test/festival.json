@@ -1,0 +1,96 @@
+{
+  "countdownTarget": "2027-06-17T15:00:00+02:00",
+  "days": [
+    {
+      "date": "2027-06-17",
+      "id": "2027-06-17"
+    },
+    {
+      "date": "2027-06-18",
+      "id": "2027-06-18"
+    },
+    {
+      "date": "2027-06-19",
+      "id": "2027-06-19"
+    },
+    {
+      "date": "2027-06-20",
+      "id": "2027-06-20"
+    }
+  ],
+  "edition": 2027,
+  "runningOrderPublished": true,
+  "stages": [
+    {
+      "id": "mainstage-1",
+      "isNew": false,
+      "name": "Mainstage 1",
+      "order": 1,
+      "pairId": "ms"
+    },
+    {
+      "id": "mainstage-2",
+      "isNew": false,
+      "name": "Mainstage 2",
+      "order": 2,
+      "pairId": "ms"
+    },
+    {
+      "id": "warzone",
+      "isNew": false,
+      "name": "Warzone",
+      "order": 3,
+      "pairId": "warzone-riot"
+    },
+    {
+      "id": "riot",
+      "isNew": true,
+      "name": "Riot",
+      "order": 4,
+      "pairId": "warzone-riot"
+    },
+    {
+      "id": "valley",
+      "isNew": false,
+      "name": "Valley",
+      "order": 5,
+      "pairId": "valley-abyss"
+    },
+    {
+      "id": "abyss",
+      "isNew": true,
+      "name": "Abyss",
+      "order": 6,
+      "pairId": "valley-abyss"
+    },
+    {
+      "id": "altar",
+      "isNew": false,
+      "name": "Altar",
+      "order": 7,
+      "pairId": "altar-forge"
+    },
+    {
+      "id": "forge",
+      "isNew": true,
+      "name": "Forge",
+      "order": 8,
+      "pairId": "altar-forge"
+    },
+    {
+      "id": "temple",
+      "isNew": false,
+      "name": "Temple",
+      "order": 9,
+      "pairId": "temple-crypt"
+    },
+    {
+      "id": "crypt",
+      "isNew": true,
+      "name": "Crypt",
+      "order": 10,
+      "pairId": "temple-crypt"
+    }
+  ],
+  "timeZone": "Europe/Paris"
+}
