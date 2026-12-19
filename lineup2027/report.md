@@ -1,6 +1,6 @@
 # Rapport line-up 2027
 
-Généré le 2026-12-13T00:11:58Z.
+Généré le 2026-12-19T16:37:57Z.
 
 ## Résumé
 
@@ -15,7 +15,7 @@ Généré le 2026-12-13T00:11:58Z.
 | Avec famille de genre | 305 / 307 |
 | Avec identifiant Apple Music | 301 / 307 |
 | Avec MBID (MusicBrainz) | 288 / 307 |
-| Recherche Apple Music / MusicBrainz | aucune (tout vient du cache) |
+| Recherche Apple Music / MusicBrainz | désactivée (--no-enrichment) : cache uniquement |
 | En attente de recherche (relancer l'outil) | 0 |
 
 | Jour | Mainstage 1 | Mainstage 2 | Warzone | Riot | Valley | Abyss | Altar | Forge | Temple | Crypt | Total |
@@ -27,11 +27,157 @@ Généré le 2026-12-13T00:11:58Z.
 
 ## Changements
 
-### Ajoutés (1)
-- Kanine — 2027-06-18, mainstage-2
-
-### Retirés (1)
-- Kanine — 2027-06-18, mainstage-2
+### Modifiés (150)
+- 16 Horsepower : pays : Usa → États-Unis
+- Abyssic : pays : Norvege → Norvège
+- Aephanemer : style : Death Metal Melodique → Death Metal Mélodique
+- Agnostic Front : pays : Usa → États-Unis
+- ALIAS : style : Rock Psyche → Rock Psyché
+- Angel Du$t : pays : Usa → États-Unis
+- Anna von Hausswolff : style : Darkwave Neo Classique → Darkwave Néo Classique ; pays : Suede → Suède
+- Antichrist Siege Machine : pays : Usa → États-Unis
+- Arch Enemy : pays : Suede → Suède
+- Armored Saint : pays : Usa → États-Unis
+- Asava : pays : Usa → États-Unis
+- Babe Haven : pays : Usa → États-Unis
+- Bad Religion : pays : Usa → États-Unis
+- BAPHY : pays : Norvege → Norvège
+- Basement : style : Hardcore Melodique → Hardcore Mélodique
+- BIG ASS TRUCK I.E. : pays : Usa → États-Unis
+- Black Breath : pays : Usa → États-Unis
+- Blackwater Holylight : pays : Usa → États-Unis
+- blink-182 : pays : Usa → États-Unis
+- Blue Öyster Cult : pays : Usa → États-Unis
+- Body Count feat. Ice-T : pays : Usa → États-Unis
+- Bongzilla : pays : Usa → États-Unis
+- Brymir : style : Death Metal Melodique → Death Metal Mélodique
+- Carnivore A.D. : pays : Usa → États-Unis
+- Carpathian Forest : pays : Norvege → Norvège
+- Caspian : pays : Usa → États-Unis
+- Children of Bodom : style : Death Metal Melodique → Death Metal Mélodique
+- CIV : pays : Usa → États-Unis
+- Clutch : pays : Usa → États-Unis
+- Combichrist : pays : Norvege → Norvège
+- Comeback Kid : style : Hardcore Melodique → Hardcore Mélodique
+- Converge : pays : Usa → États-Unis
+- Crucified Barbara : pays : Suede → Suède
+- Dälek : pays : Usa → États-Unis
+- Dark Tranquillity : style : Death Metal Melodique → Death Metal Mélodique ; pays : Suede → Suède
+- Daughtry : pays : Usa → États-Unis
+- Dayseeker : pays : Usa → États-Unis
+- Death to all : pays : Usa → États-Unis
+- DeathbyRomy : pays : Usa → États-Unis
+- Der Weg einer Freiheit : style : Black Metal Atmospherique → Black Metal Atmosphérique
+- Dimmu Borgir : pays : Norvege → Norvège
+- Dinosaur Jr. : pays : Usa → États-Unis
+- Doom! Noo Yelbek : style : Rock Neo-Psychedelique → Rock Néo-Psychédélique
+- DOWN : pays : Usa → États-Unis
+- Earth : pays : Usa → États-Unis
+- Earth Tongue : style : Heavy Doom Psyche → Heavy Doom Psyché ; pays : Nouvelle-Zelande → Nouvelle-Zélande
+- Emma Ruth Rundle : pays : Usa → États-Unis
+- Emperor : pays : Norvege → Norvège
+- Enslaved : pays : Norvege → Norvège
+- Europe : pays : Suede → Suède
+- Evanescence : pays : Usa → États-Unis
+- Exhumed : pays : Usa → États-Unis
+- Extermination Dismemberment : pays : Bielorussie → Biélorussie
+- Failure : pays : Usa → États-Unis
+- Faith No More : pays : Usa → États-Unis
+- Forbidden : pays : Usa → États-Unis
+- Frankie and the Witch Fingers : pays : Usa → États-Unis
+- Frenzee : pays : Grece → Grèce
+- From Ashes to New : pays : Usa → États-Unis
+- Fu Manchu : pays : Usa → États-Unis
+- Fuming Mouth : pays : Usa → États-Unis
+- Gatta Morta : pays : Usa → États-Unis
+- Ghostemane : pays : Usa → États-Unis
+- Gideon : pays : Usa → États-Unis
+- grandson : pays : Usa → États-Unis
+- Graveyard : pays : Suede → Suède
+- GWAR : pays : Usa → États-Unis
+- Gyasi : pays : Usa → États-Unis
+- H2O : pays : Usa → États-Unis
+- Highly Suspect : pays : Usa → États-Unis
+- Hippie Death Cult : pays : Usa → États-Unis
+- Ho99o9 : pays : Usa → États-Unis
+- I Prevail : pays : Usa → États-Unis
+- In the Woods... : pays : Norvege → Norvège
+- Incantation : pays : Usa → États-Unis
+- Initiate : pays : Usa → États-Unis
+- Insomnium : style : Death Metal Melodique → Death Metal Mélodique
+- John Garcia : pays : Usa → États-Unis
+- Jungle Rot : pays : Usa → États-Unis
+- Katatonia : pays : Suede → Suède
+- Killswitch Engage : pays : Usa → États-Unis
+- King Buffalo : style : Stoner Psychedelique → Stoner Psychédélique ; pays : Usa → États-Unis
+- Komodor : style : Rock Psychedelique → Rock Psychédélique
+- Krimewatch : pays : Usa → États-Unis
+- Kylesa : pays : Usa → États-Unis
+- Les Bâtards du Roi : style : Black Metal Melodique → Black Metal Mélodique
+- Liv Sin : pays : Suede → Suède
+- LOCKED SHUT : pays : Usa → États-Unis
+- Lorna Shore : pays : Usa → États-Unis
+- Madball : pays : Usa → États-Unis
+- Marilyn Manson : pays : Usa → États-Unis
+- Master's Hammer : style : Black Metal Experimental → Black Metal Expérimental ; pays : Republique Tcheque → Tchéquie
+- Metal Church : pays : Usa → États-Unis
+- Millencolin : pays : Suede → Suède
+- Monolord : pays : Suede → Suède
+- Motionless In White : pays : Usa → États-Unis
+- Mötley Crüe : pays : Usa → États-Unis
+- Murphy's Law : pays : Usa → États-Unis
+- Nailbomb : pays : Bresil → Brésil
+- Nebula : pays : Usa → États-Unis
+- Nekrogoblikon : pays : Usa → États-Unis
+- Nemuer : pays : Republique Tcheque → Tchéquie
+- Neurosis : pays : Usa → États-Unis
+- Nile : pays : Usa → États-Unis
+- Novembers Doom : pays : Usa → États-Unis
+- Nunslaughter : pays : Usa → États-Unis
+- Nyktophobia : style : Death Metal Melodique → Death Metal Mélodique
+- Orbit Culture : style : Death Metal Melodique → Death Metal Mélodique ; pays : Suede → Suède
+- Overkill : pays : Usa → États-Unis
+- Pig Destroyer : pays : Usa → États-Unis
+- Poison the Well : pays : Usa → États-Unis
+- Primus : pays : Usa → États-Unis
+- Rival Sons : pays : Usa → États-Unis
+- Ruim : pays : Norvege → Norvège
+- Sanctuary : pays : Usa → États-Unis
+- Sasquatch : pays : Usa → États-Unis
+- Sevendust : pays : Usa → États-Unis
+- Showing Teeth : pays : Usa → États-Unis
+- SHUTDOWN : pays : Usa → États-Unis
+- Sick Of It All : pays : Usa → États-Unis
+- Skinhead : pays : Usa → États-Unis
+- Slash : pays : Usa → États-Unis
+- Slomosa : pays : Norvege → Norvège
+- Staind : pays : Usa → États-Unis
+- Static-X : pays : Usa → États-Unis
+- Sunami : pays : Usa → États-Unis
+- Svarttjern : pays : Norvege → Norvège
+- SYMPHONY X : pays : Usa → États-Unis
+- Terror : pays : Usa → États-Unis
+- The Barbarians of California : pays : Usa → États-Unis
+- THE DARK.FM : pays : Usa → États-Unis
+- The Interrupters : pays : Usa → États-Unis
+- The Mars Volta : pays : Usa → États-Unis
+- The Paradox : pays : Usa → États-Unis
+- The Virgos : pays : Usa → États-Unis
+- Therion : pays : Suede → Suède
+- Tom Morello : pays : Usa → États-Unis
+- Turnstile : pays : Usa → États-Unis
+- Ved Buens Ende : pays : Norvege → Norvège
+- Viagra Boys : pays : Suede → Suède
+- Vio-Lence : pays : Usa → États-Unis
+- VIOLENT VIRA : pays : Usa → États-Unis
+- Vitriol : pays : Usa → États-Unis
+- Void : pays : Usa → États-Unis
+- Walls of Jericho : pays : Usa → États-Unis
+- Warzone : pays : Usa → États-Unis
+- Watain : pays : Suede → Suède
+- XCOMM : pays : Usa → États-Unis
+- YOB : pays : Usa → États-Unis
+- Youth of Today : pays : Usa → États-Unis
 
 ## Avertissements (5)
 

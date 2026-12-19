@@ -3,8 +3,8 @@
     "appleMusicID" : "53051",
     "artworkURL" : "https://is1-ssl.mzstatic.com/image/thumb/Features124/v4/16/4c/63/164c63aa-dc94-541e-f655-34b984b83a60/pr_source.png/{w}x{h}bb.jpg",
     "country" : {
-      "en" : "Usa",
-      "fr" : "Usa"
+      "en" : "United States",
+      "fr" : "États-Unis"
     },
     "dayId" : "2027-06-17",
     "genreFamily" : "hard-rock",
@@ -41,7 +41,7 @@
     "appleMusicID" : "1438418258",
     "artworkURL" : "https://is1-ssl.mzstatic.com/image/thumb/AMCArtistImages221/v4/33/15/9f/33159f7f-86af-84f2-b4a5-44b22de5107a/file_cropped.png/{w}x{h}bb.jpg",
     "country" : {
-      "en" : "Uk",
+      "en" : "United Kingdom",
       "fr" : "Royaume-Uni"
     },
     "dayId" : "2027-06-20",
@@ -61,7 +61,7 @@
     "artworkURL" : "https://is1-ssl.mzstatic.com/image/thumb/Music69/v4/f8/72/c9/f872c963-d702-b016-8772-4cd6811484c8/cover.jpg/{w}x{h}ac.jpg",
     "country" : {
       "en" : "Norway",
-      "fr" : "Norvege"
+      "fr" : "Norvège"
     },
     "dayId" : "2027-06-20",
     "genreFamily" : "doom-stoner-sludge",
@@ -91,7 +91,7 @@
     "stageId" : "altar",
     "style" : {
       "en" : "Melodic Death Metal",
-      "fr" : "Death Metal Melodique"
+      "fr" : "Death Metal Mélodique"
     }
   },
   {
@@ -117,8 +117,8 @@
     "appleMusicID" : "45435391",
     "artworkURL" : "https://is1-ssl.mzstatic.com/image/thumb/Features115/v4/84/9c/d4/849cd49e-5be2-9279-e297-d5ed862614c8/pr_source.png/{w}x{h}bb.jpg",
     "country" : {
-      "en" : "Usa",
-      "fr" : "Usa"
+      "en" : "United States",
+      "fr" : "États-Unis"
     },
     "dayId" : "2027-06-18",
     "genreFamily" : "hardcore-metalcore",
@@ -147,15 +147,15 @@
     "stageId" : "abyss",
     "style" : {
       "en" : "Psych Rock",
-      "fr" : "Rock Psyche"
+      "fr" : "Rock Psyché"
     }
   },
   {
     "appleMusicID" : "657097036",
     "artworkURL" : "https://is1-ssl.mzstatic.com/image/thumb/AMCArtistImages221/v4/d9/36/2e/d9362e85-467b-30e1-5f28-cec71ffd7bb3/ami-identity-155771cf69a65db5ed770574e94a2477-2025-07-03T12-46-25.927Z_cropped.png/{w}x{h}bb.jpg",
     "country" : {
-      "en" : "Usa",
-      "fr" : "Usa"
+      "en" : "United States",
+      "fr" : "États-Unis"
     },
     "dayId" : "2027-06-18",
     "genreFamily" : "hardcore-metalcore",
@@ -174,7 +174,7 @@
     "artworkURL" : "https://is1-ssl.mzstatic.com/image/thumb/Features114/v4/5d/7c/e5/5d7ce57a-bced-d0d4-a336-3ef2ebfd54b7/mzl.rgbglkhr.jpg/{w}x{h}bb.jpg",
     "country" : {
       "en" : "Sweden",
-      "fr" : "Suede"
+      "fr" : "Suède"
     },
     "dayId" : "2027-06-20",
     "genreFamily" : "gothic-dark",
@@ -185,7 +185,7 @@
     "stageId" : "abyss",
     "style" : {
       "en" : "Neoclassical Darkwave",
-      "fr" : "Darkwave Neo Classique"
+      "fr" : "Darkwave Néo Classique"
     }
   },
   {
@@ -211,8 +211,8 @@
     "appleMusicID" : "1292806824",
     "artworkURL" : "https://is1-ssl.mzstatic.com/image/thumb/Features211/v4/10/b9/f7/10b9f71b-12c9-4683-900c-e45cc05b82ec/mzl.mwbufkxl.jpg/{w}x{h}bb.jpg",
     "country" : {
-      "en" : "Usa",
-      "fr" : "Usa"
+      "en" : "United States",
+      "fr" : "États-Unis"
     },
     "dayId" : "2027-06-20",
     "genreFamily" : "black-metal",
@@ -231,7 +231,7 @@
     "artworkURL" : "https://is1-ssl.mzstatic.com/image/thumb/AMCArtistImages221/v4/47/be/c4/47bec414-a8b2-a070-e8f4-6c36857a3420/ami-identity-9e0dd35c76fa4c69d629ca11af543147-2026-07-06T18-43-23.947Z_cropped.png/{w}x{h}bb.jpg",
     "country" : {
       "en" : "Sweden",
-      "fr" : "Suede"
+      "fr" : "Suède"
     },
     "dayId" : "2027-06-19",
     "genreFamily" : "death-grind",
@@ -249,8 +249,8 @@
     "appleMusicID" : "54261072",
     "artworkURL" : "https://is1-ssl.mzstatic.com/image/thumb/AMCArtistImages221/v4/f5/72/3c/f5723ccc-2575-dec1-27a5-474bac49a77a/ami-identity-34e89377183f26ae884f650d1247172d-2026-06-19T20-40-19.757Z_cropped.png/{w}x{h}bb.jpg",
     "country" : {
-      "en" : "Usa",
-      "fr" : "Usa"
+      "en" : "United States",
+      "fr" : "États-Unis"
     },
     "dayId" : "2027-06-17",
     "genreFamily" : "heavy-power",
@@ -268,8 +268,8 @@
     "appleMusicID" : "1502315488",
     "artworkURL" : "https://is1-ssl.mzstatic.com/image/thumb/AMCArtistImages221/v4/0c/3a/92/0c3a92eb-3234-05a8-fc40-44d169feb400/ami-identity-b8dc029d25fabafda930c798ecb8e97d-2025-08-29T01-21-40.925Z_cropped.png/{w}x{h}bb.jpg",
     "country" : {
-      "en" : "Usa",
-      "fr" : "Usa"
+      "en" : "United States",
+      "fr" : "États-Unis"
     },
     "dayId" : "2027-06-18",
     "genreFamily" : "alternative-nu-prog",
@@ -306,8 +306,8 @@
     "appleMusicID" : "1598477704",
     "artworkURL" : "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/07/e7/2d/07e72d93-8e0c-7765-2cb4-3801631d4c7c/5061122880739_cover.jpg/{w}x{h}ac.jpg",
     "country" : {
-      "en" : "Usa",
-      "fr" : "Usa"
+      "en" : "United States",
+      "fr" : "États-Unis"
     },
     "dayId" : "2027-06-20",
     "genreFamily" : "punk",
@@ -325,8 +325,8 @@
     "appleMusicID" : "150160",
     "artworkURL" : "https://is1-ssl.mzstatic.com/image/thumb/Features125/v4/a0/1e/75/a01e756e-d118-7629-10e6-ba299fb5a4f8/pr_source.png/{w}x{h}bb.jpg",
     "country" : {
-      "en" : "Usa",
-      "fr" : "Usa"
+      "en" : "United States",
+      "fr" : "États-Unis"
     },
     "dayId" : "2027-06-18",
     "genreFamily" : "punk",
@@ -345,7 +345,7 @@
     "artworkURL" : "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/e5/9a/93/e59a938f-a97c-9066-5425-653dcf4e7bc6/artwork.jpg/{w}x{h}ac.jpg",
     "country" : {
       "en" : "Norway",
-      "fr" : "Norvege"
+      "fr" : "Norvège"
     },
     "dayId" : "2027-06-20",
     "genreFamily" : "black-metal",
@@ -363,7 +363,7 @@
     "appleMusicID" : "14084822",
     "artworkURL" : "https://is1-ssl.mzstatic.com/image/thumb/AMCArtistImages211/v4/1f/f0/22/1ff022f0-6295-15ba-d4e8-30994efd5283/ami-identity-19ada6135923f53a8ed21b3b77bdba68-2026-03-02T16-51-35.382Z_cropped.png/{w}x{h}bb.jpg",
     "country" : {
-      "en" : "Uk",
+      "en" : "United Kingdom",
       "fr" : "Royaume-Uni"
     },
     "dayId" : "2027-06-19",
@@ -375,7 +375,7 @@
     "stageId" : "mainstage-1",
     "style" : {
       "en" : "Melodic Hardcore",
-      "fr" : "Hardcore Melodique"
+      "fr" : "Hardcore Mélodique"
     }
   },
   {
@@ -401,7 +401,7 @@
     "appleMusicID" : "17258126",
     "artworkURL" : "https://is1-ssl.mzstatic.com/image/thumb/Features115/v4/c7/52/0d/c7520dcf-6d50-d230-f0d2-8222f5798d53/pr_source.png/{w}x{h}bb.jpg",
     "country" : {
-      "en" : "Uk",
+      "en" : "United Kingdom",
       "fr" : "Royaume-Uni"
     },
     "dayId" : "2027-06-17",
@@ -420,8 +420,8 @@
     "appleMusicID" : "1799832122",
     "artworkURL" : "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/11/df/d6/11dfd639-2957-22bc-1f84-5abc88498ecb/199282518836_cover.jpg/{w}x{h}ac.jpg",
     "country" : {
-      "en" : "Usa",
-      "fr" : "Usa"
+      "en" : "United States",
+      "fr" : "États-Unis"
     },
     "dayId" : "2027-06-20",
     "genreFamily" : "hardcore-metalcore",
@@ -458,8 +458,8 @@
     "appleMusicID" : "337458294",
     "artworkURL" : "https://is1-ssl.mzstatic.com/image/thumb/Features124/v4/2a/4a/5f/2a4a5ffd-762c-e6d1-88a6-7d45d51fe77e/mzl.yeqdndzm.jpg/{w}x{h}bb.jpg",
     "country" : {
-      "en" : "Usa",
-      "fr" : "Usa"
+      "en" : "United States",
+      "fr" : "États-Unis"
     },
     "dayId" : "2027-06-19",
     "genreFamily" : "punk",
@@ -477,8 +477,8 @@
     "appleMusicID" : "1332149043",
     "artworkURL" : "https://is1-ssl.mzstatic.com/image/thumb/AMCArtistImages211/v4/23/54/a7/2354a7e9-7c78-a63f-6427-19fac587d9be/file_cropped.png/{w}x{h}bb.jpg",
     "country" : {
-      "en" : "Usa",
-      "fr" : "Usa"
+      "en" : "United States",
+      "fr" : "États-Unis"
     },
     "dayId" : "2027-06-20",
     "genreFamily" : "doom-stoner-sludge",
@@ -496,8 +496,8 @@
     "appleMusicID" : "116851",
     "artworkURL" : "https://is1-ssl.mzstatic.com/image/thumb/AMCArtistImages126/v4/65/62/19/656219e0-9f60-ea44-806a-f396784d0992/a54cf2c0-30ca-4c31-87e0-3f4b3b5d0548_ami-identity-e3a39a439aad3816a4fd61791faa2231-2023-09-18T15-59-58.456Z_cropped.png/{w}x{h}bb.jpg",
     "country" : {
-      "en" : "Usa",
-      "fr" : "Usa"
+      "en" : "United States",
+      "fr" : "États-Unis"
     },
     "dayId" : "2027-06-17",
     "genreFamily" : "punk",
@@ -534,8 +534,8 @@
     "appleMusicID" : "472017",
     "artworkURL" : "https://is1-ssl.mzstatic.com/image/thumb/AMCArtistImages221/v4/5b/23/9f/5b239f54-d0ad-37a7-f00f-06d436dbc9dd/ami-identity-4ca42b74c2ecbd24c6e95f18341af87b-2025-11-18T18-30-03.221Z_cropped.png/{w}x{h}bb.jpg",
     "country" : {
-      "en" : "Usa",
-      "fr" : "Usa"
+      "en" : "United States",
+      "fr" : "États-Unis"
     },
     "dayId" : "2027-06-18",
     "genreFamily" : "hard-rock",
@@ -553,8 +553,8 @@
     "appleMusicID" : "645352",
     "artworkURL" : "https://is1-ssl.mzstatic.com/image/thumb/Features115/v4/d5/c3/44/d5c3440d-5471-1fda-d079-3b17fded257d/mzl.qffrtlyv.jpg/{w}x{h}bb.jpg",
     "country" : {
-      "en" : "Usa",
-      "fr" : "Usa"
+      "en" : "United States",
+      "fr" : "États-Unis"
     },
     "dayId" : "2027-06-17",
     "genreFamily" : "hardcore-metalcore",
@@ -571,8 +571,8 @@
     "appleMusicID" : "75088388",
     "artworkURL" : "https://is1-ssl.mzstatic.com/image/thumb/Music114/v4/8d/9f/86/8d9f8681-6a36-67a6-e392-377b54a5941e/s05.ntmpbcak.jpg/{w}x{h}ac.jpg",
     "country" : {
-      "en" : "Usa",
-      "fr" : "Usa"
+      "en" : "United States",
+      "fr" : "États-Unis"
     },
     "dayId" : "2027-06-19",
     "genreFamily" : "doom-stoner-sludge",
@@ -609,7 +609,7 @@
     "appleMusicID" : "1485710149",
     "artworkURL" : "https://is1-ssl.mzstatic.com/image/thumb/Features124/v4/fb/92/41/fb924121-eeff-9a05-ec3b-efecaa2f3283/pr_source.png/{w}x{h}bb.jpg",
     "country" : {
-      "en" : "Uk",
+      "en" : "United Kingdom",
       "fr" : "Royaume-Uni"
     },
     "dayId" : "2027-06-17",
@@ -628,7 +628,7 @@
     "appleMusicID" : "546389",
     "artworkURL" : "https://is1-ssl.mzstatic.com/image/thumb/AMCArtistImages211/v4/61/59/94/61599461-829f-73ca-53f3-69011481d43b/ami_U003aidentity_U003a86dbac9626b7b1ab3d067beeff317b29-2026-10-27T17-21-41.981Z_cropped.png/{w}x{h}bb.jpg",
     "country" : {
-      "en" : "Uk",
+      "en" : "United Kingdom",
       "fr" : "Royaume-Uni"
     },
     "dayId" : "2027-06-19",
@@ -647,7 +647,7 @@
     "appleMusicID" : "4163922",
     "artworkURL" : "https://is1-ssl.mzstatic.com/image/thumb/AMCArtistImages126/v4/5e/59/67/5e5967fd-a042-7def-b4aa-3dad73453ae3/f1776ba0-6176-4a74-b1a0-e6c0d7442ce1_ami-identity-a2b1d78310635ad04eef48c9cb6039a5-2023-08-16T00-33-38.173Z_cropped.png/{w}x{h}bb.jpg",
     "country" : {
-      "en" : "Mexique",
+      "en" : "Mexico",
       "fr" : "Mexique"
     },
     "dayId" : "2027-06-18",
@@ -716,14 +716,14 @@
     "stageId" : "altar",
     "style" : {
       "en" : "Melodic Death Metal",
-      "fr" : "Death Metal Melodique"
+      "fr" : "Death Metal Mélodique"
     }
   },
   {
     "appleMusicID" : "50077521",
     "artworkURL" : "https://is1-ssl.mzstatic.com/image/thumb/AMCArtistImages221/v4/3e/91/d3/3e91d359-27b8-93ab-e281-d56c5553cfeb/ami_U003aidentity_U003a58b486372b084417d8d37feab322ff00-2026-09-23T14-15-50.594Z_cropped.png/{w}x{h}bb.jpg",
     "country" : {
-      "en" : "Uk",
+      "en" : "United Kingdom",
       "fr" : "Royaume-Uni"
     },
     "dayId" : "2027-06-20",
@@ -761,7 +761,7 @@
     "appleMusicID" : "1489034831",
     "artworkURL" : "https://is1-ssl.mzstatic.com/image/thumb/AMCArtistImages211/v4/b1/a9/8a/b1a98a05-2a08-ed7f-c6f1-9eb6d21d2dc8/ami-identity-62a3297a897db2e648d6a2d2d3956d50-2026-04-30T16-37-49.014Z_cropped.png/{w}x{h}bb.jpg",
     "country" : {
-      "en" : "Uk",
+      "en" : "United Kingdom",
       "fr" : "Royaume-Uni"
     },
     "dayId" : "2027-06-18",
@@ -780,8 +780,8 @@
     "appleMusicID" : "1872069614",
     "artworkURL" : "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/1f/71/2b/1f712b6e-8d4a-e3c1-8e2c-44e95d180b61/cover.jpg/{w}x{h}ac.jpg",
     "country" : {
-      "en" : "Usa",
-      "fr" : "Usa"
+      "en" : "United States",
+      "fr" : "États-Unis"
     },
     "dayId" : "2027-06-20",
     "genreFamily" : "thrash",
@@ -800,7 +800,7 @@
     "artworkURL" : "https://is1-ssl.mzstatic.com/image/thumb/Music124/v4/99/63/55/99635500-65b0-24fd-5a71-6c2497ad6822/mzi.sjrqfyet.tif/{w}x{h}ac.jpg",
     "country" : {
       "en" : "Norway",
-      "fr" : "Norvege"
+      "fr" : "Norvège"
     },
     "dayId" : "2027-06-19",
     "genreFamily" : "black-metal",
@@ -837,8 +837,8 @@
     "appleMusicID" : "3695537",
     "artworkURL" : "https://is1-ssl.mzstatic.com/image/thumb/Features125/v4/63/24/f9/6324f94f-26f3-31b8-8d87-e087e34ef71c/mzl.jauvsaso.jpg/{w}x{h}bb.jpg",
     "country" : {
-      "en" : "Usa",
-      "fr" : "Usa"
+      "en" : "United States",
+      "fr" : "États-Unis"
     },
     "dayId" : "2027-06-17",
     "genreFamily" : "post",
@@ -856,7 +856,7 @@
     "appleMusicID" : "1526306794",
     "artworkURL" : "https://is1-ssl.mzstatic.com/image/thumb/AMCArtistImages211/v4/70/cb/aa/70cbaa47-cab7-5caa-7b5e-9d74912fb4ee/file_cropped.png/{w}x{h}bb.jpg",
     "country" : {
-      "en" : "Uk",
+      "en" : "United Kingdom",
       "fr" : "Royaume-Uni"
     },
     "dayId" : "2027-06-20",
@@ -906,15 +906,15 @@
     "stageId" : "altar",
     "style" : {
       "en" : "Melodic Death Metal",
-      "fr" : "Death Metal Melodique"
+      "fr" : "Death Metal Mélodique"
     }
   },
   {
     "appleMusicID" : "27076397",
     "artworkURL" : "https://is1-ssl.mzstatic.com/image/thumb/Music116/v4/28/a8/a4/28a8a4fc-4f4c-3fb9-8986-cb125e9e3cfa/196626164186.jpg/{w}x{h}ac.jpg",
     "country" : {
-      "en" : "Usa",
-      "fr" : "Usa"
+      "en" : "United States",
+      "fr" : "États-Unis"
     },
     "dayId" : "2027-06-19",
     "genreFamily" : "hardcore-metalcore",
@@ -951,8 +951,8 @@
     "appleMusicID" : "154628",
     "artworkURL" : "https://is1-ssl.mzstatic.com/image/thumb/Features115/v4/26/4e/a0/264ea02a-eab1-c46d-df94-e4434c9d4e1f/mzl.yvyvrfhi.jpg/{w}x{h}bb.jpg",
     "country" : {
-      "en" : "Usa",
-      "fr" : "Usa"
+      "en" : "United States",
+      "fr" : "États-Unis"
     },
     "dayId" : "2027-06-20",
     "genreFamily" : "doom-stoner-sludge",
@@ -988,8 +988,8 @@
     "appleMusicID" : "49450697",
     "artworkURL" : "https://is1-ssl.mzstatic.com/image/thumb/AMCArtistImages122/v4/0a/76/de/0a76de88-3a41-e7b2-5036-c83155bc9ec4/729a8faf-358c-4810-98cb-61ea1513fe1d_ami-identity-8795b416a043162c9fde8f2b59c7dad4-2024-03-09T15-07-16.511Z_cropped.png/{w}x{h}bb.jpg",
     "country" : {
-      "en" : "Norvege",
-      "fr" : "Norvege"
+      "en" : "Norway",
+      "fr" : "Norvège"
     },
     "dayId" : "2027-06-19",
     "genreFamily" : "industrial-electro",
@@ -1019,7 +1019,7 @@
     "stageId" : "warzone",
     "style" : {
       "en" : "Melodic Hardcore",
-      "fr" : "Hardcore Melodique"
+      "fr" : "Hardcore Mélodique"
     }
   },
   {
@@ -1044,8 +1044,8 @@
     "appleMusicID" : "15405383",
     "artworkURL" : "https://is1-ssl.mzstatic.com/image/thumb/AMCArtistImages221/v4/d2/f2/40/d2f2400c-ad9e-b42b-44b0-7fce59670222/ami-identity-17ec80736cb5b8911a7d2c35189b3099-2026-04-20T13-01-54.726Z_cropped.png/{w}x{h}bb.jpg",
     "country" : {
-      "en" : "Usa",
-      "fr" : "Usa"
+      "en" : "United States",
+      "fr" : "États-Unis"
     },
     "dayId" : "2027-06-20",
     "genreFamily" : "hardcore-metalcore",
@@ -1101,7 +1101,7 @@
     "appleMusicID" : "1642494064",
     "artworkURL" : "https://is1-ssl.mzstatic.com/image/thumb/AMCArtistImages221/v4/a7/4a/da/a74adade-966c-f5b5-06b6-c65475167f03/ami-identity-005e972954bfc0568f9af2913ed4299a-2026-01-20T11-13-11.616Z_cropped.png/{w}x{h}bb.jpg",
     "country" : {
-      "en" : "Uk",
+      "en" : "United Kingdom",
       "fr" : "Royaume-Uni"
     },
     "dayId" : "2027-06-19",
@@ -1120,7 +1120,7 @@
     "appleMusicID" : "3738030",
     "artworkURL" : "https://is1-ssl.mzstatic.com/image/thumb/Features115/v4/ba/9c/c3/ba9cc37a-084d-4965-9cf4-6567743903dd/mzl.iiojimjq.jpg/{w}x{h}bb.jpg",
     "country" : {
-      "en" : "Uk",
+      "en" : "United Kingdom",
       "fr" : "Royaume-Uni"
     },
     "dayId" : "2027-06-17",
@@ -1156,7 +1156,7 @@
     "appleMusicID" : "1814931942",
     "artworkURL" : "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/86/58/a9/8658a90f-0bb3-d085-481a-a457b86ccda1/712132166584_cover.jpg/{w}x{h}ac.jpg",
     "country" : {
-      "en" : "Uk",
+      "en" : "United Kingdom",
       "fr" : "Royaume-Uni"
     },
     "dayId" : "2027-06-20",
@@ -1176,7 +1176,7 @@
     "artworkURL" : "https://is1-ssl.mzstatic.com/image/thumb/Music/v4/43/9b/e4/439be475-ec28-8e35-e0e9-58f1614df276/825646583706.jpg/{w}x{h}ac.jpg",
     "country" : {
       "en" : "Sweden",
-      "fr" : "Suede"
+      "fr" : "Suède"
     },
     "dayId" : "2027-06-19",
     "genreFamily" : "hard-rock",
@@ -1213,8 +1213,8 @@
     "appleMusicID" : "4294362",
     "artworkURL" : "https://is1-ssl.mzstatic.com/image/thumb/AMCArtistImages221/v4/0f/ad/e4/0fade4db-8de3-a888-66d1-01faf9ee862c/ami-identity-7c58353d63e5dec71acf69a1766991af-2026-01-13T21-02-03.554Z_cropped.png/{w}x{h}bb.jpg",
     "country" : {
-      "en" : "Usa",
-      "fr" : "Usa"
+      "en" : "United States",
+      "fr" : "États-Unis"
     },
     "dayId" : "2027-06-19",
     "genreFamily" : "industrial-electro",
@@ -1252,7 +1252,7 @@
     "artworkURL" : "https://is1-ssl.mzstatic.com/image/thumb/Features125/v4/40/de/29/40de298d-edf1-2a8a-a823-13c570d38efe/mzl.mfcnvbtd.jpg/{w}x{h}bb.jpg",
     "country" : {
       "en" : "Sweden",
-      "fr" : "Suede"
+      "fr" : "Suède"
     },
     "dayId" : "2027-06-20",
     "genreFamily" : "death-grind",
@@ -1263,7 +1263,7 @@
     "stageId" : "crypt",
     "style" : {
       "en" : "Melodic Death Metal",
-      "fr" : "Death Metal Melodique"
+      "fr" : "Death Metal Mélodique"
     }
   },
   {
@@ -1308,8 +1308,8 @@
     "appleMusicID" : "748174",
     "artworkURL" : "https://is1-ssl.mzstatic.com/image/thumb/AMCArtistImages221/v4/cd/0c/9f/cd0c9f13-a524-4a80-00c3-05d40f960d10/file_cropped.png/{w}x{h}bb.jpg",
     "country" : {
-      "en" : "Usa",
-      "fr" : "Usa"
+      "en" : "United States",
+      "fr" : "États-Unis"
     },
     "dayId" : "2027-06-18",
     "genreFamily" : "post",
@@ -1327,8 +1327,8 @@
     "appleMusicID" : "726336927",
     "artworkURL" : "https://is1-ssl.mzstatic.com/image/thumb/AMCArtistImages221/v4/7d/41/bb/7d41bba2-4d5d-4e24-6659-98e7a3d19f53/file_cropped.png/{w}x{h}bb.jpg",
     "country" : {
-      "en" : "Usa",
-      "fr" : "Usa"
+      "en" : "United States",
+      "fr" : "États-Unis"
     },
     "dayId" : "2027-06-18",
     "genreFamily" : "hardcore-metalcore",
@@ -1365,8 +1365,8 @@
     "appleMusicID" : "1609882226",
     "artworkURL" : "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/67/9f/f3/679ff38d-76db-e1c8-40bb-4105b5b2e12f/5063859464305_cover.jpg/{w}x{h}ac.jpg",
     "country" : {
-      "en" : "Usa",
-      "fr" : "Usa"
+      "en" : "United States",
+      "fr" : "États-Unis"
     },
     "dayId" : "2027-06-17",
     "genreFamily" : "death-grind",
@@ -1384,8 +1384,8 @@
     "appleMusicID" : "1269402784",
     "artworkURL" : "https://is1-ssl.mzstatic.com/image/thumb/AMCArtistImages211/v4/69/e6/07/69e60782-6f4b-321d-fac5-582bf1c4a187/file_cropped.png/{w}x{h}bb.jpg",
     "country" : {
-      "en" : "Usa",
-      "fr" : "Usa"
+      "en" : "United States",
+      "fr" : "États-Unis"
     },
     "dayId" : "2027-06-20",
     "genreFamily" : "gothic-dark",
@@ -1472,7 +1472,7 @@
     "stageId" : "crypt",
     "style" : {
       "en" : "Atmospheric Black Metal",
-      "fr" : "Black Metal Atmospherique"
+      "fr" : "Black Metal Atmosphérique"
     }
   },
   {
@@ -1498,7 +1498,7 @@
     "appleMusicID" : "1714058243",
     "artworkURL" : "https://is1-ssl.mzstatic.com/image/thumb/AMCArtistImages221/v4/1b/f0/05/1bf005ac-988f-0d3f-bab9-f60e832af89a/d0b4b65e-51a4-4c29-9aac-3cd4ea529168_file_cropped.png/{w}x{h}bb.jpg",
     "country" : {
-      "en" : "Uk",
+      "en" : "United Kingdom",
       "fr" : "Royaume-Uni"
     },
     "dayId" : "2027-06-20",
@@ -1517,7 +1517,7 @@
     "artworkURL" : "https://is1-ssl.mzstatic.com/image/thumb/AMCArtistImages221/v4/11/c7/f9/11c7f9ab-4a5d-f7f6-55c7-963d68a4750a/ami-identity-7d5e36206ba32b50f0a8333734cb551c-2026-04-01T17-17-45.496Z_cropped.png/{w}x{h}bb.jpg",
     "country" : {
       "en" : "Norway",
-      "fr" : "Norvege"
+      "fr" : "Norvège"
     },
     "dayId" : "2027-06-17",
     "genreFamily" : "black-metal",
@@ -1535,8 +1535,8 @@
     "appleMusicID" : "509577",
     "artworkURL" : "https://is1-ssl.mzstatic.com/image/thumb/AMCArtistImages221/v4/31/8e/47/318e4792-01d4-7198-f4f9-b64814380384/ami-identity-5ab0ce9b255a243053adebb5f6f0a176-2026-06-30T16-01-31.814Z_cropped.png/{w}x{h}bb.jpg",
     "country" : {
-      "en" : "Usa",
-      "fr" : "Usa"
+      "en" : "United States",
+      "fr" : "États-Unis"
     },
     "dayId" : "2027-06-17",
     "genreFamily" : "post",
@@ -1573,7 +1573,7 @@
     "appleMusicID" : "3184401",
     "artworkURL" : "https://is1-ssl.mzstatic.com/image/thumb/Music112/v4/3a/99/b4/3a99b49e-e381-086d-6c1d-09343f00bda6/pr_source.png/{w}x{h}bb.jpg",
     "country" : {
-      "en" : "Uk",
+      "en" : "United Kingdom",
       "fr" : "Royaume-Uni"
     },
     "dayId" : "2027-06-17",
@@ -1678,15 +1678,15 @@
     "stageId" : "valley",
     "style" : {
       "en" : "Neo-Psychedelic Rock",
-      "fr" : "Rock Neo-Psychedelique"
+      "fr" : "Rock Néo-Psychédélique"
     }
   },
   {
     "appleMusicID" : "149695",
     "artworkURL" : "https://is1-ssl.mzstatic.com/image/thumb/Features115/v4/45/a4/a9/45a4a95b-7e6a-0a99-4ae5-9d797f837bf1/mzl.kwodfpxq.jpg/{w}x{h}bb.jpg",
     "country" : {
-      "en" : "Usa",
-      "fr" : "Usa"
+      "en" : "United States",
+      "fr" : "États-Unis"
     },
     "dayId" : "2027-06-19",
     "genreFamily" : "heavy-power",
@@ -1704,8 +1704,8 @@
     "appleMusicID" : "3251807",
     "artworkURL" : "https://is1-ssl.mzstatic.com/image/thumb/Features115/v4/ef/30/15/ef30150b-b27d-9561-f5f8-a8a09620730d/pr_source.png/{w}x{h}bb.jpg",
     "country" : {
-      "en" : "Usa",
-      "fr" : "Usa"
+      "en" : "United States",
+      "fr" : "États-Unis"
     },
     "dayId" : "2027-06-19",
     "genreFamily" : "doom-stoner-sludge",
@@ -1723,8 +1723,8 @@
     "appleMusicID" : "1378996083",
     "artworkURL" : "https://is1-ssl.mzstatic.com/image/thumb/AMCArtistImages221/v4/c0/b7/c3/c0b7c3fc-1f5a-3a27-d18d-ad2e7d6a5c62/ami-identity-d30ec6893cc6eaa3f36faa3282820db8-2025-10-14T21-37-02.429Z_cropped.png/{w}x{h}bb.jpg",
     "country" : {
-      "en" : "New-Zeland",
-      "fr" : "Nouvelle-Zelande"
+      "en" : "New Zealand",
+      "fr" : "Nouvelle-Zélande"
     },
     "dayId" : "2027-06-20",
     "genreFamily" : "doom-stoner-sludge",
@@ -1735,7 +1735,7 @@
     "stageId" : "abyss",
     "style" : {
       "en" : "Psychedelic Heavy Doom",
-      "fr" : "Heavy Doom Psyche"
+      "fr" : "Heavy Doom Psyché"
     }
   },
   {
@@ -1761,8 +1761,8 @@
     "appleMusicID" : "360994442",
     "artworkURL" : "https://is1-ssl.mzstatic.com/image/thumb/Music115/v4/4d/56/0c/4d560cab-8f30-7afc-bf2e-350a29ee4793/pr_source.png/{w}x{h}bb.jpg",
     "country" : {
-      "en" : "Usa",
-      "fr" : "Usa"
+      "en" : "United States",
+      "fr" : "États-Unis"
     },
     "dayId" : "2027-06-20",
     "genreFamily" : "folk-pagan",
@@ -1781,7 +1781,7 @@
     "artworkURL" : "https://is1-ssl.mzstatic.com/image/thumb/Features125/v4/f5/f1/49/f5f14935-5549-392e-2699-b10785126290/pr_source.png/{w}x{h}bb.jpg",
     "country" : {
       "en" : "Norway",
-      "fr" : "Norvege"
+      "fr" : "Norvège"
     },
     "dayId" : "2027-06-19",
     "genreFamily" : "black-metal",
@@ -1838,7 +1838,7 @@
     "artworkURL" : "https://is1-ssl.mzstatic.com/image/thumb/Music122/v4/f2/8c/f6/f28cf639-8347-a20e-bc36-4b2bb563fbad/pr_source.png/{w}x{h}bb.jpg",
     "country" : {
       "en" : "Norway",
-      "fr" : "Norvege"
+      "fr" : "Norvège"
     },
     "dayId" : "2027-06-18",
     "genreFamily" : "heavy-power",
@@ -1876,7 +1876,7 @@
     "artworkURL" : "https://is1-ssl.mzstatic.com/image/thumb/AMCArtistImages211/v4/10/cb/a2/10cba2ca-14f4-de0e-cf07-2401e3105478/ami-identity-e46d9ad8383880922ae344c90818c6eb-2026-04-28T10-40-27.074Z_cropped.png/{w}x{h}bb.jpg",
     "country" : {
       "en" : "Sweden",
-      "fr" : "Suede"
+      "fr" : "Suède"
     },
     "dayId" : "2027-06-17",
     "genreFamily" : "heavy-power",
@@ -1894,8 +1894,8 @@
     "appleMusicID" : "42102393",
     "artworkURL" : "https://is1-ssl.mzstatic.com/image/thumb/AMCArtistImages221/v4/b9/f8/05/b9f805c9-8a18-36c9-c07f-bece3de2db39/file_cropped.png/{w}x{h}bb.jpg",
     "country" : {
-      "en" : "Usa",
-      "fr" : "Usa"
+      "en" : "United States",
+      "fr" : "États-Unis"
     },
     "dayId" : "2027-06-20",
     "genreFamily" : "gothic-dark",
@@ -1932,8 +1932,8 @@
     "appleMusicID" : "74420429",
     "artworkURL" : "https://is1-ssl.mzstatic.com/image/thumb/Features221/v4/d5/f3/cc/d5f3cc60-c577-46b7-d71f-72b43f9daa1c/mzl.maqiwfcg.jpg/{w}x{h}bb.jpg",
     "country" : {
-      "en" : "Usa",
-      "fr" : "Usa"
+      "en" : "United States",
+      "fr" : "États-Unis"
     },
     "dayId" : "2027-06-18",
     "genreFamily" : "death-grind",
@@ -1952,7 +1952,7 @@
     "artworkURL" : "https://is1-ssl.mzstatic.com/image/thumb/Features114/v4/14/ed/ee/14edee9b-212c-d968-afbf-47b3b0621776/702881302_image.jpg/{w}x{h}bb.jpg",
     "country" : {
       "en" : "Belarus",
-      "fr" : "Bielorussie"
+      "fr" : "Biélorussie"
     },
     "dayId" : "2027-06-18",
     "genreFamily" : "death-grind",
@@ -1970,8 +1970,8 @@
     "appleMusicID" : "1646309",
     "artworkURL" : "https://is1-ssl.mzstatic.com/image/thumb/AMCArtistImages221/v4/2f/0d/c3/2f0dc34f-7d18-41d8-f926-58eeac4a7fb2/ami-identity-334db3f97048ae5b2ee78feef90322a6-2026-02-17T04-54-40.032Z_cropped.png/{w}x{h}bb.jpg",
     "country" : {
-      "en" : "Usa",
-      "fr" : "Usa"
+      "en" : "United States",
+      "fr" : "États-Unis"
     },
     "dayId" : "2027-06-18",
     "genreFamily" : "post",
@@ -1989,8 +1989,8 @@
     "appleMusicID" : "170077",
     "artworkURL" : "https://is1-ssl.mzstatic.com/image/thumb/AMCArtistImages126/v4/ac/c1/b3/acc1b343-aa3f-7eb4-1d86-18e3dc43e604/ad7f3507-c680-47d6-b976-d80bf1a678d6_ami-identity-5b96a0754319b3acd3555c0e842fa53d-2023-12-20T16-58-19.203Z_cropped.png/{w}x{h}bb.jpg",
     "country" : {
-      "en" : "Usa",
-      "fr" : "Usa"
+      "en" : "United States",
+      "fr" : "États-Unis"
     },
     "dayId" : "2027-06-19",
     "genreFamily" : "alternative-nu-prog",
@@ -2065,8 +2065,8 @@
     "appleMusicID" : "4276504",
     "artworkURL" : "https://is1-ssl.mzstatic.com/image/thumb/AMCArtistImages221/v4/85/b1/34/85b13454-586d-ea0b-ae8d-8594dab24dbe/ami-identity-5f39dc0b344ea2fa58533ece77eaf010-2026-07-22T13-03-38.194Z_cropped.png/{w}x{h}bb.jpg",
     "country" : {
-      "en" : "Usa",
-      "fr" : "Usa"
+      "en" : "United States",
+      "fr" : "États-Unis"
     },
     "dayId" : "2027-06-18",
     "genreFamily" : "thrash",
@@ -2084,8 +2084,8 @@
     "appleMusicID" : "1780921421",
     "artworkURL" : "https://is1-ssl.mzstatic.com/image/thumb/Music126/v4/05/bf/7c/05bf7ca5-3c9b-6d27-c48c-0462b2ef2ea1/196626870711.jpg/{w}x{h}ac.jpg",
     "country" : {
-      "en" : "Usa",
-      "fr" : "Usa"
+      "en" : "United States",
+      "fr" : "États-Unis"
     },
     "dayId" : "2027-06-17",
     "genreFamily" : "punk",
@@ -2104,7 +2104,7 @@
     "artworkURL" : "https://is1-ssl.mzstatic.com/image/thumb/Music122/v4/71/ea/db/71eadbe4-8691-a752-8c0a-d5cf02b0ed70/198004938198.jpg/{w}x{h}ac.jpg",
     "country" : {
       "en" : "Greece",
-      "fr" : "Grece"
+      "fr" : "Grèce"
     },
     "dayId" : "2027-06-17",
     "genreFamily" : "punk",
@@ -2122,8 +2122,8 @@
     "appleMusicID" : "688645097",
     "artworkURL" : "https://is1-ssl.mzstatic.com/image/thumb/AMCArtistImages221/v4/fa/ae/71/faae71ac-bcd1-d931-13f4-652d8ca66860/ami-identity-4f014f2bf21c99ed6ec917336f96a9b9-2026-02-18T16-45-33.607Z_cropped.png/{w}x{h}bb.jpg",
     "country" : {
-      "en" : "Usa",
-      "fr" : "Usa"
+      "en" : "United States",
+      "fr" : "États-Unis"
     },
     "dayId" : "2027-06-18",
     "genreFamily" : "hardcore-metalcore",
@@ -2160,8 +2160,8 @@
     "appleMusicID" : "3295575",
     "artworkURL" : "https://is1-ssl.mzstatic.com/image/thumb/AMCArtistImages112/v4/c0/82/42/c08242de-4245-7770-ff0f-7c4ca5ffee2d/40ea88fd-a945-4c18-b30b-83de19ca5830_ami-identity-e995bc2744d0c3a6622e29fab746ae51-2024-03-27T15-03-44.676Z_cropped.png/{w}x{h}bb.jpg",
     "country" : {
-      "en" : "Usa",
-      "fr" : "Usa"
+      "en" : "United States",
+      "fr" : "États-Unis"
     },
     "dayId" : "2027-06-20",
     "genreFamily" : "doom-stoner-sludge",
@@ -2179,8 +2179,8 @@
     "appleMusicID" : "1102638476",
     "artworkURL" : "https://is1-ssl.mzstatic.com/image/thumb/AMCArtistImages211/v4/cd/30/0a/cd300a20-a8be-b470-53b0-200f16d04fd2/ami-identity-a3028bbdf2193c0995b9ed258522e211-2026-06-24T04-44-26.366Z_cropped.png/{w}x{h}bb.jpg",
     "country" : {
-      "en" : "Usa",
-      "fr" : "Usa"
+      "en" : "United States",
+      "fr" : "États-Unis"
     },
     "dayId" : "2027-06-20",
     "genreFamily" : "death-grind",
@@ -2217,7 +2217,7 @@
     "appleMusicID" : "1735752368",
     "artworkURL" : "https://is1-ssl.mzstatic.com/image/thumb/AMCArtistImages221/v4/ed/84/05/ed840549-323b-6deb-7dce-1ec5e74e01c7/ami_U003aidentity_U003a0fd32810ea5b560b218ed197f0d3fb1f-2026-11-24T22-28-17.003Z_cropped.png/{w}x{h}bb.jpg",
     "country" : {
-      "en" : "Uk",
+      "en" : "United Kingdom",
       "fr" : "Royaume-Uni"
     },
     "dayId" : "2027-06-19",
@@ -2236,8 +2236,8 @@
     "appleMusicID" : "6790451489",
     "artworkURL" : "https://is1-ssl.mzstatic.com/image/thumb/AMCArtistImages221/v4/fd/1d/94/fd1d94d6-df63-81a6-11fc-5c5f1b4bd0d0/ami_U003aidentity_U003a6d343f1875c4c2b132658e85a3d9ef59-2026-12-08T13-22-09.623Z_cropped.png/{w}x{h}bb.jpg",
     "country" : {
-      "en" : "Usa",
-      "fr" : "Usa"
+      "en" : "United States",
+      "fr" : "États-Unis"
     },
     "dayId" : "2027-06-19",
     "genreFamily" : "doom-stoner-sludge",
@@ -2255,7 +2255,7 @@
     "appleMusicID" : "3184391",
     "artworkURL" : "https://is1-ssl.mzstatic.com/image/thumb/Features125/v4/fd/2b/50/fd2b50af-c3ce-73f5-8e98-d11bc83568be/mzl.ivcmcirm.jpg/{w}x{h}bb.jpg",
     "country" : {
-      "en" : "Uk",
+      "en" : "United Kingdom",
       "fr" : "Royaume-Uni"
     },
     "dayId" : "2027-06-17",
@@ -2273,8 +2273,8 @@
   {
     "appleMusicID" : "1465424097",
     "country" : {
-      "en" : "Usa",
-      "fr" : "Usa"
+      "en" : "United States",
+      "fr" : "États-Unis"
     },
     "dayId" : "2027-06-18",
     "genreFamily" : "industrial-electro",
@@ -2292,8 +2292,8 @@
     "appleMusicID" : "186561005",
     "artworkURL" : "https://is1-ssl.mzstatic.com/image/thumb/AMCArtistImages211/v4/11/a2/5b/11a25b5a-db05-fef7-c8c9-dbc815dc0223/file_cropped.png/{w}x{h}bb.jpg",
     "country" : {
-      "en" : "Usa",
-      "fr" : "Usa"
+      "en" : "United States",
+      "fr" : "États-Unis"
     },
     "dayId" : "2027-06-19",
     "genreFamily" : "hardcore-metalcore",
@@ -2330,8 +2330,8 @@
     "appleMusicID" : "1156231026",
     "artworkURL" : "https://is1-ssl.mzstatic.com/image/thumb/AMCArtistImages221/v4/e6/96/93/e69693d5-60ac-f068-424e-89479adbad86/ami-identity-71d386a698852493a58f68969fc2c07a-2026-04-02T19-42-54.969Z_cropped.png/{w}x{h}bb.jpg",
     "country" : {
-      "en" : "Usa",
-      "fr" : "Usa"
+      "en" : "United States",
+      "fr" : "États-Unis"
     },
     "dayId" : "2027-06-20",
     "genreFamily" : "post",
@@ -2369,7 +2369,7 @@
     "artworkURL" : "https://is1-ssl.mzstatic.com/image/thumb/AMCArtistImages221/v4/a3/0e/2c/a30e2c8a-59e5-96a7-5107-2d1439085491/ami_U003aidentity_U003a589537e1933fcebbbc252b9361a07811-2026-10-15T11-06-57.276Z_cropped.png/{w}x{h}bb.jpg",
     "country" : {
       "en" : "Sweden",
-      "fr" : "Suede"
+      "fr" : "Suède"
     },
     "dayId" : "2027-06-19",
     "genreFamily" : "doom-stoner-sludge",
@@ -2387,8 +2387,8 @@
     "appleMusicID" : "28693087",
     "artworkURL" : "https://is1-ssl.mzstatic.com/image/thumb/AMCArtistImages221/v4/33/36/c1/3336c1b6-30da-be40-cdda-66ac619ca2d4/ami-identity-a453f922446c96d1b3e07df5dee9292c-2026-04-28T16-00-20.683Z_cropped.png/{w}x{h}bb.jpg",
     "country" : {
-      "en" : "Usa",
-      "fr" : "Usa"
+      "en" : "United States",
+      "fr" : "États-Unis"
     },
     "dayId" : "2027-06-18",
     "genreFamily" : "thrash",
@@ -2406,8 +2406,8 @@
     "appleMusicID" : "1462471294",
     "artworkURL" : "https://is1-ssl.mzstatic.com/image/thumb/AMCArtistImages211/v4/78/58/b3/7858b3bf-7e32-7a1e-012a-0bf97838e66e/file_cropped.png/{w}x{h}bb.jpg",
     "country" : {
-      "en" : "Usa",
-      "fr" : "Usa"
+      "en" : "United States",
+      "fr" : "États-Unis"
     },
     "dayId" : "2027-06-17",
     "genreFamily" : "hard-rock",
@@ -2425,8 +2425,8 @@
     "appleMusicID" : "66698",
     "artworkURL" : "https://is1-ssl.mzstatic.com/image/thumb/Features125/v4/ac/fd/68/acfd6870-3d3a-1219-8b15-dc3b0328e3d1/pr_source.png/{w}x{h}bb.jpg",
     "country" : {
-      "en" : "Usa",
-      "fr" : "Usa"
+      "en" : "United States",
+      "fr" : "États-Unis"
     },
     "dayId" : "2027-06-18",
     "genreFamily" : "hardcore-metalcore",
@@ -2500,7 +2500,7 @@
     "appleMusicID" : "1229248568",
     "artworkURL" : "https://is1-ssl.mzstatic.com/image/thumb/AMCArtistImages221/v4/d1/59/57/d15957a8-4e72-0378-9a8c-85dfccf23c1c/ami-identity-022f657ecfa269579bc367deb0249230-2025-10-24T16-31-51.294Z_cropped.png/{w}x{h}bb.jpg",
     "country" : {
-      "en" : "Uk",
+      "en" : "United Kingdom",
       "fr" : "Royaume-Uni"
     },
     "dayId" : "2027-06-20",
@@ -2538,7 +2538,7 @@
     "appleMusicID" : "1479075772",
     "artworkURL" : "https://is1-ssl.mzstatic.com/image/thumb/AMCArtistImages211/v4/4e/a5/80/4ea580f1-38fc-cdc1-fbd5-c8404f3840d3/43604c85-606a-438d-8314-d5f0c277bf89_ami-identity-3880bc264047f46c3d778abf8524b847-2024-06-24T19-44-21.821Z_cropped.png/{w}x{h}bb.jpg",
     "country" : {
-      "en" : "Uk",
+      "en" : "United Kingdom",
       "fr" : "Royaume-Uni"
     },
     "dayId" : "2027-06-19",
@@ -2557,8 +2557,8 @@
     "appleMusicID" : "419913603",
     "artworkURL" : "https://is1-ssl.mzstatic.com/image/thumb/AMCArtistImages221/v4/d7/02/0b/d7020b41-d00f-e79c-01d1-a20ef21aa21d/ami-identity-e77a45aeef7ca73ca4d4df46a83bc73b-2026-02-27T00-14-03.924Z_cropped.png/{w}x{h}bb.jpg",
     "country" : {
-      "en" : "Usa",
-      "fr" : "Usa"
+      "en" : "United States",
+      "fr" : "États-Unis"
     },
     "dayId" : "2027-06-20",
     "genreFamily" : "hard-rock",
@@ -2576,8 +2576,8 @@
     "appleMusicID" : "1470256277",
     "artworkURL" : "https://is1-ssl.mzstatic.com/image/thumb/AMCArtistImages211/v4/e1/b6/e0/e1b6e004-fe0b-8e84-51ac-d10299cedee7/ami_U003aidentity_U003a313e00688e42e05df962c8ecbf08a1f5-2026-09-26T00-55-16.226Z_cropped.png/{w}x{h}bb.jpg",
     "country" : {
-      "en" : "Usa",
-      "fr" : "Usa"
+      "en" : "United States",
+      "fr" : "États-Unis"
     },
     "dayId" : "2027-06-19",
     "genreFamily" : "doom-stoner-sludge",
@@ -2595,8 +2595,8 @@
     "appleMusicID" : "914858329",
     "artworkURL" : "https://is1-ssl.mzstatic.com/image/thumb/AMCArtistImages221/v4/44/93/32/449332d1-2f6f-8cf8-b598-6db93e70e79d/ami-identity-89300b1a88fb0e69744136f8c90cdb44-2025-09-29T15-42-42.553Z_cropped.png/{w}x{h}bb.jpg",
     "country" : {
-      "en" : "Usa",
-      "fr" : "Usa"
+      "en" : "United States",
+      "fr" : "États-Unis"
     },
     "dayId" : "2027-06-17",
     "genreFamily" : "punk",
@@ -2633,7 +2633,7 @@
     "appleMusicID" : "1449601841",
     "artworkURL" : "https://is1-ssl.mzstatic.com/image/thumb/AMCArtistImages211/v4/50/f1/44/50f14481-28db-8ebe-8c52-74250a6fcbbf/ami-identity-d448d42df3021e2b6928531057ba76de-2025-02-27T20-03-54.212Z_cropped.png/{w}x{h}bb.jpg",
     "country" : {
-      "en" : "Uk",
+      "en" : "United Kingdom",
       "fr" : "Royaume-Uni"
     },
     "dayId" : "2027-06-20",
@@ -2652,8 +2652,8 @@
     "appleMusicID" : "948448824",
     "artworkURL" : "https://is1-ssl.mzstatic.com/image/thumb/AMCArtistImages221/v4/fd/17/42/fd1742ef-b911-f11f-22f1-661ce4626919/ami-identity-b5d4c729416512f19762de797702e3b8-2025-06-20T20-27-16.409Z_cropped.png/{w}x{h}bb.jpg",
     "country" : {
-      "en" : "Usa",
-      "fr" : "Usa"
+      "en" : "United States",
+      "fr" : "États-Unis"
     },
     "dayId" : "2027-06-18",
     "genreFamily" : "hardcore-metalcore",
@@ -2671,7 +2671,7 @@
     "appleMusicID" : "538474829",
     "artworkURL" : "https://is1-ssl.mzstatic.com/image/thumb/AMCArtistImages221/v4/b2/da/6c/b2da6c16-35e1-3517-082e-94ede5b880eb/ami-identity-20d03e0c24b9141cf7fa582f34639048-2025-08-07T15-51-49.757Z_cropped.png/{w}x{h}bb.jpg",
     "country" : {
-      "en" : "Uk",
+      "en" : "United Kingdom",
       "fr" : "Royaume-Uni"
     },
     "dayId" : "2027-06-19",
@@ -2710,7 +2710,7 @@
     "artworkURL" : "https://is1-ssl.mzstatic.com/image/thumb/Music125/v4/1b/ce/bb/1bcebb2f-9852-e6e2-50e2-7a72882c052f/cover.jpg/{w}x{h}ac.jpg",
     "country" : {
       "en" : "Norway",
-      "fr" : "Norvege"
+      "fr" : "Norvège"
     },
     "dayId" : "2027-06-18",
     "genreFamily" : "black-metal",
@@ -2728,8 +2728,8 @@
     "appleMusicID" : "27292051",
     "artworkURL" : "https://is1-ssl.mzstatic.com/image/thumb/Features115/v4/45/a2/5d/45a25d3c-3da5-7957-8daa-e59b99520c7d/mzl.tmpifhhz.jpg/{w}x{h}bb.jpg",
     "country" : {
-      "en" : "Usa",
-      "fr" : "Usa"
+      "en" : "United States",
+      "fr" : "États-Unis"
     },
     "dayId" : "2027-06-20",
     "genreFamily" : "death-grind",
@@ -2747,7 +2747,7 @@
     "appleMusicID" : "1459865692",
     "artworkURL" : "https://is1-ssl.mzstatic.com/image/thumb/AMCArtistImages221/v4/e9/6d/17/e96d17b3-44d3-add8-b0b1-dc40da150f54/file_cropped.png/{w}x{h}bb.jpg",
     "country" : {
-      "en" : "Uk",
+      "en" : "United Kingdom",
       "fr" : "Royaume-Uni"
     },
     "dayId" : "2027-06-20",
@@ -2766,8 +2766,8 @@
     "appleMusicID" : "1440572303",
     "artworkURL" : "https://is1-ssl.mzstatic.com/image/thumb/AMCArtistImages221/v4/0c/cc/55/0ccc55b3-bbec-fdab-4c5c-38213fa7c94f/ami-identity-99e5b1d7d7a3ae01fd00a322a121054a-2026-07-09T04-06-21.129Z_cropped.png/{w}x{h}bb.jpg",
     "country" : {
-      "en" : "Usa",
-      "fr" : "Usa"
+      "en" : "United States",
+      "fr" : "États-Unis"
     },
     "dayId" : "2027-06-19",
     "genreFamily" : "hardcore-metalcore",
@@ -2805,7 +2805,7 @@
     "stageId" : "altar",
     "style" : {
       "en" : "Melodic Death Metal",
-      "fr" : "Death Metal Melodique"
+      "fr" : "Death Metal Mélodique"
     }
   },
   {
@@ -2850,8 +2850,8 @@
     "appleMusicID" : "135419642",
     "artworkURL" : "https://is1-ssl.mzstatic.com/image/thumb/Features115/v4/39/c0/d2/39c0d2e7-fd66-07bc-94c7-243aadf04d8a/mzl.gkgxbnea.jpg/{w}x{h}bb.jpg",
     "country" : {
-      "en" : "Usa",
-      "fr" : "Usa"
+      "en" : "United States",
+      "fr" : "États-Unis"
     },
     "dayId" : "2027-06-20",
     "genreFamily" : "doom-stoner-sludge",
@@ -2869,7 +2869,7 @@
     "appleMusicID" : "154707",
     "artworkURL" : "https://is1-ssl.mzstatic.com/image/thumb/Features116/v4/26/1f/8e/261f8e61-cf35-3489-dd7a-5fdac9237b15/mzl.qkolxegi.jpg/{w}x{h}bb.jpg",
     "country" : {
-      "en" : "Uk",
+      "en" : "United Kingdom",
       "fr" : "Royaume-Uni"
     },
     "dayId" : "2027-06-19",
@@ -2888,8 +2888,8 @@
     "appleMusicID" : "3563178",
     "artworkURL" : "https://is1-ssl.mzstatic.com/image/thumb/Features124/v4/f7/e3/31/f7e3313c-1cd4-4c7b-1002-8ad385aafce1/mzl.jloyfbdo.jpg/{w}x{h}bb.jpg",
     "country" : {
-      "en" : "Usa",
-      "fr" : "Usa"
+      "en" : "United States",
+      "fr" : "États-Unis"
     },
     "dayId" : "2027-06-17",
     "genreFamily" : "death-grind",
@@ -2927,7 +2927,7 @@
     "artworkURL" : "https://is1-ssl.mzstatic.com/image/thumb/AMCArtistImages221/v4/98/7d/4e/987d4e41-e01b-b033-f596-8f00b955bb4f/ami-identity-4abaebde472e42bb2bff186c3eee5969-2025-04-08T14-36-25.297Z_cropped.png/{w}x{h}bb.jpg",
     "country" : {
       "en" : "Sweden",
-      "fr" : "Suede"
+      "fr" : "Suède"
     },
     "dayId" : "2027-06-20",
     "genreFamily" : "doom-stoner-sludge",
@@ -2945,8 +2945,8 @@
     "appleMusicID" : "14268438",
     "artworkURL" : "https://is1-ssl.mzstatic.com/image/thumb/Features125/v4/84/2d/a7/842da74e-459b-5fdd-7a02-4793530b8c73/mzl.mzogwvrd.jpg/{w}x{h}bb.jpg",
     "country" : {
-      "en" : "Usa",
-      "fr" : "Usa"
+      "en" : "United States",
+      "fr" : "États-Unis"
     },
     "dayId" : "2027-06-18",
     "genreFamily" : "hardcore-metalcore",
@@ -2964,8 +2964,8 @@
     "appleMusicID" : "779559027",
     "artworkURL" : "https://is1-ssl.mzstatic.com/image/thumb/AMCArtistImages211/v4/f9/ab/50/f9ab5040-4784-4cdd-44b0-17e32235dcb9/ami-identity-3711c7cb7a608cd87cf73e12b67dcf32-2026-05-30T16-19-11.347Z_cropped.png/{w}x{h}bb.jpg",
     "country" : {
-      "en" : "Usa",
-      "fr" : "Usa"
+      "en" : "United States",
+      "fr" : "États-Unis"
     },
     "dayId" : "2027-06-19",
     "genreFamily" : "doom-stoner-sludge",
@@ -2976,7 +2976,7 @@
     "stageId" : "valley",
     "style" : {
       "en" : "Psychedelic Stoner",
-      "fr" : "Stoner Psychedelique"
+      "fr" : "Stoner Psychédélique"
     }
   },
   {
@@ -3002,7 +3002,7 @@
     "appleMusicID" : "1652580282",
     "artworkURL" : "https://is1-ssl.mzstatic.com/image/thumb/AMCArtistImages211/v4/43/f2/ff/43f2ff4d-9acd-f14d-2344-acae8c260058/ami_U003aidentity_U003a36862a9cd6bbb88b106db5067bc09927-2026-09-18T09-03-20.183Z_cropped.png/{w}x{h}bb.jpg",
     "country" : {
-      "en" : "Uk",
+      "en" : "United Kingdom",
       "fr" : "Royaume-Uni"
     },
     "dayId" : "2027-06-19",
@@ -3032,7 +3032,7 @@
     "stageId" : "valley",
     "style" : {
       "en" : "Psychedelic Rock",
-      "fr" : "Rock Psychedelique"
+      "fr" : "Rock Psychédélique"
     }
   },
   {
@@ -3077,8 +3077,8 @@
     "appleMusicID" : "1157671151",
     "artworkURL" : "https://is1-ssl.mzstatic.com/image/thumb/Music124/v4/d5/b5/99/d5b59964-6377-6c31-af4c-d1fb19e8e087/LOR045_Krimewatch_RGB.jpg/{w}x{h}ac.jpg",
     "country" : {
-      "en" : "Usa",
-      "fr" : "Usa"
+      "en" : "United States",
+      "fr" : "États-Unis"
     },
     "dayId" : "2027-06-18",
     "genreFamily" : "hardcore-metalcore",
@@ -3096,8 +3096,8 @@
     "appleMusicID" : "26094346",
     "artworkURL" : "https://is1-ssl.mzstatic.com/image/thumb/Features115/v4/3d/e9/44/3de9447f-7152-b703-1adc-2d28aca0effe/mzl.uczrdqgk.jpg/{w}x{h}bb.jpg",
     "country" : {
-      "en" : "Usa",
-      "fr" : "Usa"
+      "en" : "United States",
+      "fr" : "États-Unis"
     },
     "dayId" : "2027-06-18",
     "genreFamily" : "doom-stoner-sludge",
@@ -3182,7 +3182,7 @@
     "stageId" : "temple",
     "style" : {
       "en" : "Melodic Black Metal",
-      "fr" : "Black Metal Melodique"
+      "fr" : "Black Metal Mélodique"
     }
   },
   {
@@ -3228,7 +3228,7 @@
     "artworkURL" : "https://is1-ssl.mzstatic.com/image/thumb/AMCArtistImages221/v4/a7/c0/cb/a7c0cbcb-92ba-527f-f08f-224171db8dd9/ami-identity-a7029635bc3df94a671184a9fcdbd1bb-2026-08-05T07-56-05.956Z_cropped.png/{w}x{h}bb.jpg",
     "country" : {
       "en" : "Sweden",
-      "fr" : "Suede"
+      "fr" : "Suède"
     },
     "dayId" : "2027-06-19",
     "genreFamily" : "heavy-power",
@@ -3246,8 +3246,8 @@
     "appleMusicID" : "1705117156",
     "artworkURL" : "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/c1/61/c0/c161c0e2-9572-c61b-9246-3bebcb5d1d66/859790888042.png/{w}x{h}ac.jpg",
     "country" : {
-      "en" : "Usa",
-      "fr" : "Usa"
+      "en" : "United States",
+      "fr" : "États-Unis"
     },
     "dayId" : "2027-06-19",
     "genreFamily" : "hardcore-metalcore",
@@ -3303,8 +3303,8 @@
     "appleMusicID" : "385220213",
     "artworkURL" : "https://is1-ssl.mzstatic.com/image/thumb/AMCArtistImages211/v4/97/2e/56/972e5653-3cde-7a1b-100f-00b3777b3316/ami-identity-b8a3cf5cc002c815388544863c4b0fe7-2026-04-22T00-29-24.483Z_cropped.png/{w}x{h}bb.jpg",
     "country" : {
-      "en" : "Usa",
-      "fr" : "Usa"
+      "en" : "United States",
+      "fr" : "États-Unis"
     },
     "dayId" : "2027-06-18",
     "genreFamily" : "death-grind",
@@ -3360,8 +3360,8 @@
     "appleMusicID" : "7255611",
     "artworkURL" : "https://is1-ssl.mzstatic.com/image/thumb/AMCArtistImages221/v4/4f/22/13/4f22135f-eb0a-d7f7-39ff-e11563eeb978/file_cropped.png/{w}x{h}bb.jpg",
     "country" : {
-      "en" : "Usa",
-      "fr" : "Usa"
+      "en" : "United States",
+      "fr" : "États-Unis"
     },
     "dayId" : "2027-06-18",
     "genreFamily" : "hardcore-metalcore",
@@ -3435,8 +3435,8 @@
     "appleMusicID" : "251375",
     "artworkURL" : "https://is1-ssl.mzstatic.com/image/thumb/AMCArtistImages211/v4/03/6b/83/036b83ed-1842-22f1-879f-414bc87d78cb/ami-identity-bbe467831287d0f38b4a24ce90978ed9-2026-06-10T17-56-40.377Z_cropped.png/{w}x{h}bb.jpg",
     "country" : {
-      "en" : "Usa",
-      "fr" : "Usa"
+      "en" : "United States",
+      "fr" : "États-Unis"
     },
     "dayId" : "2027-06-18",
     "genreFamily" : "industrial-electro",
@@ -3472,8 +3472,8 @@
     "appleMusicID" : "1115108320",
     "artworkURL" : "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/58/46/53/58465380-78b7-0e56-fcbd-ab6fa7206bfa/199900229755.jpg/{w}x{h}ac.jpg",
     "country" : {
-      "en" : "Czech Republic",
-      "fr" : "Republique Tcheque"
+      "en" : "Czechia",
+      "fr" : "Tchéquie"
     },
     "dayId" : "2027-06-19",
     "genreFamily" : "black-metal",
@@ -3484,7 +3484,7 @@
     "stageId" : "temple",
     "style" : {
       "en" : "Experimental Black Metal",
-      "fr" : "Black Metal Experimental"
+      "fr" : "Black Metal Expérimental"
     }
   },
   {
@@ -3567,8 +3567,8 @@
     "appleMusicID" : "612150",
     "artworkURL" : "https://is1-ssl.mzstatic.com/image/thumb/Features125/v4/fc/c9/a7/fcc9a706-618d-e45f-7e56-d82fdccfe309/mzl.putxllgf.jpg/{w}x{h}bb.jpg",
     "country" : {
-      "en" : "Usa",
-      "fr" : "Usa"
+      "en" : "United States",
+      "fr" : "États-Unis"
     },
     "dayId" : "2027-06-17",
     "genreFamily" : "heavy-power",
@@ -3625,7 +3625,7 @@
     "artworkURL" : "https://is1-ssl.mzstatic.com/image/thumb/Music125/v4/9d/7f/a2/9d7fa24f-8f02-9602-a2b4-c2b27e98c1c2/0045778200764.png/{w}x{h}ac.jpg",
     "country" : {
       "en" : "Sweden",
-      "fr" : "Suede"
+      "fr" : "Suède"
     },
     "dayId" : "2027-06-18",
     "genreFamily" : "punk",
@@ -3700,7 +3700,7 @@
     "appleMusicID" : "172989390",
     "artworkURL" : "https://is1-ssl.mzstatic.com/image/thumb/AMCArtistImages211/v4/08/20/fd/0820fd84-344b-877e-e53f-3f31987373fc/f91a4a8c-f023-4a95-8fd4-ea6b4bdd6b60_ami-identity-eaeeabbf96206ec0bda66e1ef7bcaa30-2024-04-11T12-50-26.320Z_cropped.png/{w}x{h}bb.jpg",
     "country" : {
-      "en" : "Japon",
+      "en" : "Japan",
       "fr" : "Japon"
     },
     "dayId" : "2027-06-17",
@@ -3720,7 +3720,7 @@
     "artworkURL" : "https://is1-ssl.mzstatic.com/image/thumb/AMCArtistImages116/v4/b1/92/82/b19282b7-d7dc-8616-d830-c7684470f092/65f556ef-8ce3-462d-8878-de3fdae545e4_file_cropped.png/{w}x{h}bb.jpg",
     "country" : {
       "en" : "Sweden",
-      "fr" : "Suede"
+      "fr" : "Suède"
     },
     "dayId" : "2027-06-18",
     "genreFamily" : "doom-stoner-sludge",
@@ -3757,8 +3757,8 @@
     "appleMusicID" : "266666216",
     "artworkURL" : "https://is1-ssl.mzstatic.com/image/thumb/AMCArtistImages211/v4/db/7f/6d/db7f6d14-7a99-067b-1444-ebb54bddcd61/ami-identity-0039c7d3bc2223c9be904e4b3a626d39-2026-06-17T14-01-28.870Z_cropped.png/{w}x{h}bb.jpg",
     "country" : {
-      "en" : "Usa",
-      "fr" : "Usa"
+      "en" : "United States",
+      "fr" : "États-Unis"
     },
     "dayId" : "2027-06-18",
     "genreFamily" : "hardcore-metalcore",
@@ -3776,8 +3776,8 @@
     "appleMusicID" : "284113",
     "artworkURL" : "https://is1-ssl.mzstatic.com/image/thumb/AMCArtistImages211/v4/2f/9c/9e/2f9c9e94-0428-4533-dec8-35b518dd7016/9daf48f0-ce4d-4af9-90af-77a79746be6c_ami-identity-f1a18726c0adca0a87ee027fa1863b05-2024-04-24T16-37-09.962Z_cropped.png/{w}x{h}bb.jpg",
     "country" : {
-      "en" : "Usa",
-      "fr" : "Usa"
+      "en" : "United States",
+      "fr" : "États-Unis"
     },
     "dayId" : "2027-06-17",
     "genreFamily" : "hard-rock",
@@ -3833,8 +3833,8 @@
     "appleMusicID" : "73194434",
     "artworkURL" : "https://is1-ssl.mzstatic.com/image/thumb/AMCArtistImages126/v4/08/c2/41/08c24145-6465-34a8-7103-3e7ed74530c3/87fd2966-dba2-491c-b9ce-a844df8e5cbe_ami-identity-33fb7f5d8c1dd53ab5d8b408f90c8f43-2023-07-27T19-31-33.158Z_cropped.png/{w}x{h}bb.jpg",
     "country" : {
-      "en" : "Usa",
-      "fr" : "Usa"
+      "en" : "United States",
+      "fr" : "États-Unis"
     },
     "dayId" : "2027-06-18",
     "genreFamily" : "hardcore-metalcore",
@@ -3853,7 +3853,7 @@
     "artworkURL" : "https://is1-ssl.mzstatic.com/image/thumb/Music/92/38/f8/mzi.ojllcwbm.jpg/{w}x{h}ac.jpg",
     "country" : {
       "en" : "Brazil",
-      "fr" : "Bresil"
+      "fr" : "Brésil"
     },
     "dayId" : "2027-06-18",
     "genreFamily" : "thrash",
@@ -3870,7 +3870,7 @@
     "appleMusicID" : "18870024",
     "artworkURL" : "https://is1-ssl.mzstatic.com/image/thumb/Features115/v4/33/07/55/330755c1-d356-2177-9d59-0a0733546c23/mzl.fqyywiar.png/{w}x{h}bb.jpg",
     "country" : {
-      "en" : "Uk",
+      "en" : "United Kingdom",
       "fr" : "Royaume-Uni"
     },
     "dayId" : "2027-06-18",
@@ -3926,8 +3926,8 @@
     "appleMusicID" : "3269284",
     "artworkURL" : "https://is1-ssl.mzstatic.com/image/thumb/Music124/v4/f8/45/b9/f845b9fc-3a85-b19b-1b6f-ce53a8725e60/cover.jpg/{w}x{h}ac.jpg",
     "country" : {
-      "en" : "Usa",
-      "fr" : "Usa"
+      "en" : "United States",
+      "fr" : "États-Unis"
     },
     "dayId" : "2027-06-18",
     "genreFamily" : "doom-stoner-sludge",
@@ -3945,8 +3945,8 @@
     "appleMusicID" : "211735139",
     "artworkURL" : "https://is1-ssl.mzstatic.com/image/thumb/Music126/v4/f5/f3/cc/f5f3cc11-0653-34c1-c5b0-719e55c7002b/pr_source.png/{w}x{h}bb.jpg",
     "country" : {
-      "en" : "Usa",
-      "fr" : "Usa"
+      "en" : "United States",
+      "fr" : "États-Unis"
     },
     "dayId" : "2027-06-18",
     "genreFamily" : "death-grind",
@@ -3964,8 +3964,8 @@
     "appleMusicID" : "939253854",
     "artworkURL" : "https://is1-ssl.mzstatic.com/image/thumb/AMCArtistImages116/v4/d9/12/99/d9129957-014a-b341-fc3e-4fbe48964891/5e49b696-91cf-43d1-9c11-9c701e351240_ami-identity-4312c5247fc7349a02c54a6e4f28b303-2023-10-24T14-17-24.685Z_cropped.png/{w}x{h}bb.jpg",
     "country" : {
-      "en" : "Czech Republic",
-      "fr" : "Republique Tcheque"
+      "en" : "Czechia",
+      "fr" : "Tchéquie"
     },
     "dayId" : "2027-06-18",
     "genreFamily" : "folk-pagan",
@@ -3983,8 +3983,8 @@
     "appleMusicID" : "18870036",
     "artworkURL" : "https://is1-ssl.mzstatic.com/image/thumb/AMCArtistImages221/v4/97/cc/f7/97ccf7cb-fba8-88aa-747f-a346a5d22255/ami-identity-d58c9108d5aae6ee76061e1386fd280a-2026-03-20T14-50-29.394Z_cropped.png/{w}x{h}bb.jpg",
     "country" : {
-      "en" : "Usa",
-      "fr" : "Usa"
+      "en" : "United States",
+      "fr" : "États-Unis"
     },
     "dayId" : "2027-06-19",
     "genreFamily" : "post",
@@ -4002,8 +4002,8 @@
     "appleMusicID" : "65885099",
     "artworkURL" : "https://is1-ssl.mzstatic.com/image/thumb/AMCArtistImages211/v4/fb/aa/98/fbaa9879-ea4d-e0ee-ff0e-f10d40d1b056/3c6b515d-9874-4065-8e9a-63957eb0369a_ami-identity-c26cd9e4be791be396af3d8b01daaf8b-2024-05-31T06-16-57.001Z_cropped.png/{w}x{h}bb.jpg",
     "country" : {
-      "en" : "Usa",
-      "fr" : "Usa"
+      "en" : "United States",
+      "fr" : "États-Unis"
     },
     "dayId" : "2027-06-20",
     "genreFamily" : "death-grind",
@@ -4040,8 +4040,8 @@
     "appleMusicID" : "159375998",
     "artworkURL" : "https://is1-ssl.mzstatic.com/image/thumb/Music113/v4/a5/41/23/a54123b1-c174-c99e-cf73-d9531ac1d27c/pr_source.png/{w}x{h}bb.jpg",
     "country" : {
-      "en" : "Usa",
-      "fr" : "Usa"
+      "en" : "United States",
+      "fr" : "États-Unis"
     },
     "dayId" : "2027-06-20",
     "genreFamily" : "doom-stoner-sludge",
@@ -4059,8 +4059,8 @@
     "appleMusicID" : "301393108",
     "artworkURL" : "https://is1-ssl.mzstatic.com/image/thumb/AMCArtistImages211/v4/30/1e/d6/301ed670-9e88-2c3e-0abe-b16617a9c0df/ami-identity-07efb55a544fe03447e17ef1f9eb2a1b-2026-04-10T13-30-25.911Z_cropped.png/{w}x{h}bb.jpg",
     "country" : {
-      "en" : "Usa",
-      "fr" : "Usa"
+      "en" : "United States",
+      "fr" : "États-Unis"
     },
     "dayId" : "2027-06-17",
     "genreFamily" : "death-grind",
@@ -4090,7 +4090,7 @@
     "stageId" : "altar",
     "style" : {
       "en" : "Melodic Death Metal",
-      "fr" : "Death Metal Melodique"
+      "fr" : "Death Metal Mélodique"
     }
   },
   {
@@ -4117,7 +4117,7 @@
     "artworkURL" : "https://is1-ssl.mzstatic.com/image/thumb/AMCArtistImages211/v4/91/af/c4/91afc4e7-f433-4171-11f1-1e1be41adb81/ami-identity-31dd16bb53cfd87a5b1474593ec5a4d9-2025-06-10T13-52-05.967Z_cropped.png/{w}x{h}bb.jpg",
     "country" : {
       "en" : "Sweden",
-      "fr" : "Suede"
+      "fr" : "Suède"
     },
     "dayId" : "2027-06-20",
     "genreFamily" : "death-grind",
@@ -4128,15 +4128,15 @@
     "stageId" : "altar",
     "style" : {
       "en" : "Melodic Death Metal",
-      "fr" : "Death Metal Melodique"
+      "fr" : "Death Metal Mélodique"
     }
   },
   {
     "appleMusicID" : "263455457",
     "artworkURL" : "https://is1-ssl.mzstatic.com/image/thumb/Features125/v4/38/16/5c/38165c92-ab31-363d-46d9-a5261fc412ca/mzl.fkvcblft.jpg/{w}x{h}bb.jpg",
     "country" : {
-      "en" : "Usa",
-      "fr" : "Usa"
+      "en" : "United States",
+      "fr" : "États-Unis"
     },
     "dayId" : "2027-06-20",
     "genreFamily" : "thrash",
@@ -4154,7 +4154,7 @@
     "appleMusicID" : "6967607",
     "artworkURL" : "https://is1-ssl.mzstatic.com/image/thumb/AMCArtistImages221/v4/32/e2/c8/32e2c8a3-ba9d-2a95-72f5-49f9c1a99441/ami-identity-e6854bc56f8c8385d923a151eaa80183-2025-08-15T14-16-06.967Z_cropped.png/{w}x{h}bb.jpg",
     "country" : {
-      "en" : "Uk",
+      "en" : "United Kingdom",
       "fr" : "Royaume-Uni"
     },
     "dayId" : "2027-06-17",
@@ -4192,7 +4192,7 @@
     "appleMusicID" : "906091085",
     "artworkURL" : "https://is1-ssl.mzstatic.com/image/thumb/Features221/v4/76/d3/82/76d38260-7e77-f0b1-8663-98253d9f27b4/mzl.aypeitzf.jpg/{w}x{h}bb.jpg",
     "country" : {
-      "en" : "Uk",
+      "en" : "United Kingdom",
       "fr" : "Royaume-Uni"
     },
     "dayId" : "2027-06-18",
@@ -4230,8 +4230,8 @@
     "appleMusicID" : "20384813",
     "artworkURL" : "https://is1-ssl.mzstatic.com/image/thumb/AMCArtistImages116/v4/36/cb/eb/36cbeb86-8bbe-0cbd-d4ac-faa45479391d/6d843aa7-9736-4592-afd5-25ab44e29c11_file_cropped.png/{w}x{h}bb.jpg",
     "country" : {
-      "en" : "Usa",
-      "fr" : "Usa"
+      "en" : "United States",
+      "fr" : "États-Unis"
     },
     "dayId" : "2027-06-18",
     "genreFamily" : "death-grind",
@@ -4287,8 +4287,8 @@
     "appleMusicID" : "1710155",
     "artworkURL" : "https://is1-ssl.mzstatic.com/image/thumb/AMCArtistImages221/v4/0b/d1/db/0bd1dbf3-c2bc-2de0-43fb-b5bb38bc4bcd/file_cropped.png/{w}x{h}bb.jpg",
     "country" : {
-      "en" : "Usa",
-      "fr" : "Usa"
+      "en" : "United States",
+      "fr" : "États-Unis"
     },
     "dayId" : "2027-06-20",
     "genreFamily" : "post",
@@ -4325,8 +4325,8 @@
     "appleMusicID" : "105588",
     "artworkURL" : "https://is1-ssl.mzstatic.com/image/thumb/Features125/v4/78/f6/3e/78f63e42-e1bb-ee41-fd3b-66ff951bffd9/mzl.vrmaxvey.jpg/{w}x{h}bb.jpg",
     "country" : {
-      "en" : "Usa",
-      "fr" : "Usa"
+      "en" : "United States",
+      "fr" : "États-Unis"
     },
     "dayId" : "2027-06-19",
     "genreFamily" : "alternative-nu-prog",
@@ -4420,8 +4420,8 @@
     "appleMusicID" : "413542573",
     "artworkURL" : "https://is1-ssl.mzstatic.com/image/thumb/AMCArtistImages116/v4/81/9f/f8/819ff8ce-8800-7fb5-d289-92880ff9236c/a93914f7-8e05-49bc-8bb9-af6486c36c3a_ami-identity-79889cf433117eb0f6ae6a3e3360d9a1-2023-08-18T16-49-14.842Z_cropped.png/{w}x{h}bb.jpg",
     "country" : {
-      "en" : "Usa",
-      "fr" : "Usa"
+      "en" : "United States",
+      "fr" : "États-Unis"
     },
     "dayId" : "2027-06-18",
     "genreFamily" : "hard-rock",
@@ -4440,7 +4440,7 @@
     "artworkURL" : "https://is1-ssl.mzstatic.com/image/thumb/Music126/v4/a2/6a/22/a26a2209-6493-56e6-4ec5-77eb94d5d58f/801056405562.jpg/{w}x{h}ac.jpg",
     "country" : {
       "en" : "Norway",
-      "fr" : "Norvege"
+      "fr" : "Norvège"
     },
     "dayId" : "2027-06-17",
     "genreFamily" : "black-metal",
@@ -4477,8 +4477,8 @@
     "appleMusicID" : "539478",
     "artworkURL" : "https://is1-ssl.mzstatic.com/image/thumb/Music113/v4/58/6d/3d/586d3d7d-c9ad-1e3e-9a84-1a0db0459383/pr_source.png/{w}x{h}bb.jpg",
     "country" : {
-      "en" : "Usa",
-      "fr" : "Usa"
+      "en" : "United States",
+      "fr" : "États-Unis"
     },
     "dayId" : "2027-06-19",
     "genreFamily" : "heavy-power",
@@ -4515,8 +4515,8 @@
     "appleMusicID" : "1244308106",
     "artworkURL" : "https://is1-ssl.mzstatic.com/image/thumb/Music124/v4/ab/01/0e/ab010e58-b237-0f04-dd16-c3a548531d9a/pr_source.png/{w}x{h}bb.jpg",
     "country" : {
-      "en" : "Usa",
-      "fr" : "Usa"
+      "en" : "United States",
+      "fr" : "États-Unis"
     },
     "dayId" : "2027-06-19",
     "genreFamily" : "doom-stoner-sludge",
@@ -4553,8 +4553,8 @@
     "appleMusicID" : "13125174",
     "artworkURL" : "https://is1-ssl.mzstatic.com/image/thumb/AMCArtistImages211/v4/0a/d0/83/0ad0837a-1ec9-0ec7-00ed-86dd748c61c6/file_cropped.png/{w}x{h}bb.jpg",
     "country" : {
-      "en" : "Usa",
-      "fr" : "Usa"
+      "en" : "United States",
+      "fr" : "États-Unis"
     },
     "dayId" : "2027-06-19",
     "genreFamily" : "alternative-nu-prog",
@@ -4572,8 +4572,8 @@
     "appleMusicID" : "1846962760",
     "artworkURL" : "https://is1-ssl.mzstatic.com/image/thumb/AMCArtistImages211/v4/78/ed/8a/78ed8af3-3f7e-e11f-a165-7e8c2aa9b707/ami_U003aidentity_U003a0e6688ee73bac62bcf50552bfcb42596-2026-10-28T06-46-18.252Z_cropped.png/{w}x{h}bb.jpg",
     "country" : {
-      "en" : "Usa",
-      "fr" : "Usa"
+      "en" : "United States",
+      "fr" : "États-Unis"
     },
     "dayId" : "2027-06-17",
     "genreFamily" : "hardcore-metalcore",
@@ -4591,8 +4591,8 @@
     "appleMusicID" : "1820231380",
     "artworkURL" : "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/94/ed/93/94ed93fd-d127-50b3-431a-e75fc81eb651/artwork.jpg/{w}x{h}ac.jpg",
     "country" : {
-      "en" : "Usa",
-      "fr" : "Usa"
+      "en" : "United States",
+      "fr" : "États-Unis"
     },
     "dayId" : "2027-06-18",
     "genreFamily" : "hardcore-metalcore",
@@ -4609,8 +4609,8 @@
     "appleMusicID" : "730832",
     "artworkURL" : "https://is1-ssl.mzstatic.com/image/thumb/Features115/v4/cb/d9/bb/cbd9bba5-4296-92d5-81c5-976bbb294234/mzl.xmqplhxb.jpg/{w}x{h}bb.jpg",
     "country" : {
-      "en" : "Usa",
-      "fr" : "Usa"
+      "en" : "United States",
+      "fr" : "États-Unis"
     },
     "dayId" : "2027-06-18",
     "genreFamily" : "hardcore-metalcore",
@@ -4700,8 +4700,8 @@
     "appleMusicID" : "1536238963",
     "artworkURL" : "https://is1-ssl.mzstatic.com/image/thumb/Music122/v4/fd/1a/1d/fd1a1d95-7da1-57b4-24e5-43396fc686e6/196925383530.jpg/{w}x{h}ac.jpg",
     "country" : {
-      "en" : "Usa",
-      "fr" : "Usa"
+      "en" : "United States",
+      "fr" : "États-Unis"
     },
     "dayId" : "2027-06-17",
     "genreFamily" : "punk",
@@ -4719,8 +4719,8 @@
     "appleMusicID" : "115556",
     "artworkURL" : "https://is1-ssl.mzstatic.com/image/thumb/AMCArtistImages221/v4/b4/e7/de/b4e7de5d-a0e3-dffa-198d-13c2b1e333fc/ami_U003aidentity_U003a41e1ab90897425ce572aa63282dd6af1-2026-10-02T00-55-41.525Z_cropped.png/{w}x{h}bb.jpg",
     "country" : {
-      "en" : "Usa",
-      "fr" : "Usa"
+      "en" : "United States",
+      "fr" : "États-Unis"
     },
     "dayId" : "2027-06-19",
     "genreFamily" : "hard-rock",
@@ -4739,7 +4739,7 @@
     "artworkURL" : "https://is1-ssl.mzstatic.com/image/thumb/AMCArtistImages221/v4/05/24/5f/05245fae-f540-1b9c-25c9-7203f02686f0/cafaa1d2-ae55-4399-bc8d-18ef7f81529c_file_cropped.png/{w}x{h}bb.jpg",
     "country" : {
       "en" : "Norway",
-      "fr" : "Norvege"
+      "fr" : "Norvège"
     },
     "dayId" : "2027-06-19",
     "genreFamily" : "doom-stoner-sludge",
@@ -4814,8 +4814,8 @@
     "appleMusicID" : "613161",
     "artworkURL" : "https://is1-ssl.mzstatic.com/image/thumb/AMCArtistImages221/v4/aa/9f/cb/aa9fcb04-ab9f-4842-e886-d9b138c2b30c/ami_U003aidentity_U003aaa0f36870c8b4a4a60e347f87f5fee53-2026-10-13T16-23-37.270Z_cropped.png/{w}x{h}bb.jpg",
     "country" : {
-      "en" : "Usa",
-      "fr" : "Usa"
+      "en" : "United States",
+      "fr" : "États-Unis"
     },
     "dayId" : "2027-06-20",
     "genreFamily" : "alternative-nu-prog",
@@ -4833,7 +4833,7 @@
     "appleMusicID" : "1476714067",
     "artworkURL" : "https://is1-ssl.mzstatic.com/image/thumb/AMCArtistImages221/v4/5f/81/c9/5f81c929-a5c9-ac2d-e8c2-88c31ee0c0d7/ami-identity-0a5481a7a02c13762b5ee3c49ba7e6a8-2026-01-14T22-04-51.811Z_cropped.png/{w}x{h}bb.jpg",
     "country" : {
-      "en" : "Uk",
+      "en" : "United Kingdom",
       "fr" : "Royaume-Uni"
     },
     "dayId" : "2027-06-18",
@@ -4852,8 +4852,8 @@
     "appleMusicID" : "161690",
     "artworkURL" : "https://is1-ssl.mzstatic.com/image/thumb/AMCArtistImages122/v4/8d/1a/91/8d1a91ef-86f0-fa21-d84f-335a3ff004aa/631965b8-0665-4f64-ac4b-3974cce35f32_ami-identity-df898d17fd54f31b712583749ded9a1e-2022-10-09T17-50-21.272Z_cropped.png/{w}x{h}bb.jpg",
     "country" : {
-      "en" : "Usa",
-      "fr" : "Usa"
+      "en" : "United States",
+      "fr" : "États-Unis"
     },
     "dayId" : "2027-06-18",
     "genreFamily" : "alternative-nu-prog",
@@ -4890,8 +4890,8 @@
     "appleMusicID" : "1556091242",
     "artworkURL" : "https://is1-ssl.mzstatic.com/image/thumb/Music116/v4/b3/91/42/b3914201-d19e-2254-942f-1a2899fca8bd/artwork.jpg/{w}x{h}ac.jpg",
     "country" : {
-      "en" : "Usa",
-      "fr" : "Usa"
+      "en" : "United States",
+      "fr" : "États-Unis"
     },
     "dayId" : "2027-06-20",
     "genreFamily" : "hardcore-metalcore",
@@ -4927,7 +4927,7 @@
     "artworkURL" : "https://is1-ssl.mzstatic.com/image/thumb/Music115/v4/c6/48/2d/c6482d90-7d2c-8bf6-4f59-191265b94267/840588153688.jpg/{w}x{h}ac.jpg",
     "country" : {
       "en" : "Norway",
-      "fr" : "Norvege"
+      "fr" : "Norvège"
     },
     "dayId" : "2027-06-19",
     "genreFamily" : "black-metal",
@@ -4964,8 +4964,8 @@
     "appleMusicID" : "181601973",
     "artworkURL" : "https://is1-ssl.mzstatic.com/image/thumb/Features115/v4/3a/ec/01/3aec0175-a959-12aa-7ef5-fcd73bdc13c6/pr_source.png/{w}x{h}bb.jpg",
     "country" : {
-      "en" : "Usa",
-      "fr" : "Usa"
+      "en" : "United States",
+      "fr" : "États-Unis"
     },
     "dayId" : "2027-06-17",
     "genreFamily" : "alternative-nu-prog",
@@ -5021,8 +5021,8 @@
     "appleMusicID" : "19123484",
     "artworkURL" : "https://is1-ssl.mzstatic.com/image/thumb/AMCArtistImages211/v4/5f/19/55/5f1955b4-0d78-21d9-b1ad-67975806dcb4/ami-identity-9f0d771f9c9de430accc55cf0291e1d5-2026-02-23T18-45-01.610Z_cropped.png/{w}x{h}bb.jpg",
     "country" : {
-      "en" : "Usa",
-      "fr" : "Usa"
+      "en" : "United States",
+      "fr" : "États-Unis"
     },
     "dayId" : "2027-06-19",
     "genreFamily" : "hardcore-metalcore",
@@ -5040,8 +5040,8 @@
     "appleMusicID" : "1724096474",
     "artworkURL" : "https://is1-ssl.mzstatic.com/image/thumb/AMCArtistImages211/v4/27/6b/99/276b990f-383d-7c3d-6a0e-05fef157a57b/ami-identity-30ad04ce2a9b1cb269fafd1db72807f8-2025-09-02T21-26-44.250Z_cropped.png/{w}x{h}bb.jpg",
     "country" : {
-      "en" : "Usa",
-      "fr" : "Usa"
+      "en" : "United States",
+      "fr" : "États-Unis"
     },
     "dayId" : "2027-06-18",
     "genreFamily" : "hardcore-metalcore",
@@ -5059,8 +5059,8 @@
     "appleMusicID" : "1834914401",
     "artworkURL" : "https://is1-ssl.mzstatic.com/image/thumb/AMCArtistImages211/v4/19/8e/66/198e6667-d909-2330-0fb3-22299c72b108/ami_U003aidentity_U003a4a00687ff7b1b29fb7f912c1a6d4c480-2026-09-14T16-46-55.743Z_cropped.png/{w}x{h}bb.jpg",
     "country" : {
-      "en" : "Usa",
-      "fr" : "Usa"
+      "en" : "United States",
+      "fr" : "États-Unis"
     },
     "dayId" : "2027-06-20",
     "genreFamily" : "hardcore-metalcore",
@@ -5078,7 +5078,7 @@
     "appleMusicID" : "61030998",
     "artworkURL" : "https://is1-ssl.mzstatic.com/image/thumb/Music122/v4/3f/53/f7/3f53f703-cc3c-62d0-ac11-f9ed5eb53ad8/669910373354.jpg/{w}x{h}ac.jpg",
     "country" : {
-      "en" : "Uk",
+      "en" : "United Kingdom",
       "fr" : "Royaume-Uni"
     },
     "dayId" : "2027-06-17",
@@ -5097,8 +5097,8 @@
     "appleMusicID" : "886243994",
     "artworkURL" : "https://is1-ssl.mzstatic.com/image/thumb/AMCArtistImages221/v4/cc/40/c9/cc40c9ea-db65-cf7f-3c1d-529c786aa5c1/ami_U003aidentity_U003a67fa83d6e438cfd5c2c37144f431b206-2026-10-08T11-03-07.806Z_cropped.png/{w}x{h}bb.jpg",
     "country" : {
-      "en" : "Usa",
-      "fr" : "Usa"
+      "en" : "United States",
+      "fr" : "États-Unis"
     },
     "dayId" : "2027-06-17",
     "genreFamily" : "punk",
@@ -5116,8 +5116,8 @@
     "appleMusicID" : "1645800",
     "artworkURL" : "https://is1-ssl.mzstatic.com/image/thumb/AMCArtistImages221/v4/3a/7f/b4/3a7fb40f-4847-2b12-4989-6cbbca7c9727/ami_U003aidentity_U003a71a5f5f5fc5319c83fe7e63e1030a6b5-2026-11-19T22-28-08.751Z_cropped.png/{w}x{h}bb.jpg",
     "country" : {
-      "en" : "Usa",
-      "fr" : "Usa"
+      "en" : "United States",
+      "fr" : "États-Unis"
     },
     "dayId" : "2027-06-17",
     "genreFamily" : "hard-rock",
@@ -5153,8 +5153,8 @@
     "appleMusicID" : "1758410917",
     "artworkURL" : "https://is1-ssl.mzstatic.com/image/thumb/AMCArtistImages211/v4/ee/a5/dd/eea5dd5d-5413-38f8-2781-d0eabfc213eb/ami-identity-0e0f9337ef64969518a24021e150a99d-2026-07-23T19-06-56.225Z_cropped.png/{w}x{h}bb.jpg",
     "country" : {
-      "en" : "Usa",
-      "fr" : "Usa"
+      "en" : "United States",
+      "fr" : "États-Unis"
     },
     "dayId" : "2027-06-18",
     "genreFamily" : "punk",
@@ -5172,7 +5172,7 @@
     "appleMusicID" : "1093102",
     "artworkURL" : "https://is1-ssl.mzstatic.com/image/thumb/Features125/v4/bc/85/e1/bc85e150-f64b-f9fa-d806-a4e99e8054ea/pr_source.png/{w}x{h}bb.jpg",
     "country" : {
-      "en" : "Uk",
+      "en" : "United Kingdom",
       "fr" : "Royaume-Uni"
     },
     "dayId" : "2027-06-19",
@@ -5191,7 +5191,7 @@
     "appleMusicID" : "137175437",
     "artworkURL" : "https://is1-ssl.mzstatic.com/image/thumb/Music/97/a2/a0/mzi.qufbbruw.jpg/{w}x{h}ac.jpg",
     "country" : {
-      "en" : "Uk",
+      "en" : "United Kingdom",
       "fr" : "Royaume-Uni"
     },
     "dayId" : "2027-06-17",
@@ -5210,8 +5210,8 @@
     "appleMusicID" : "1581051952",
     "artworkURL" : "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/84/19/ea/8419ea82-5b6b-38fa-22d1-56a6ddd07494/822603018653.jpg/{w}x{h}ac.jpg",
     "country" : {
-      "en" : "Usa",
-      "fr" : "Usa"
+      "en" : "United States",
+      "fr" : "États-Unis"
     },
     "dayId" : "2027-06-19",
     "genreFamily" : "gothic-dark",
@@ -5230,7 +5230,7 @@
     "artworkURL" : "https://is1-ssl.mzstatic.com/image/thumb/Features115/v4/f5/ea/72/f5ea72af-ba89-dea5-125f-40ce20454b39/mzl.ybuamumr.jpg/{w}x{h}bb.jpg",
     "country" : {
       "en" : "Sweden",
-      "fr" : "Suede"
+      "fr" : "Suède"
     },
     "dayId" : "2027-06-17",
     "genreFamily" : "heavy-power",
@@ -5248,8 +5248,8 @@
     "appleMusicID" : "466357",
     "artworkURL" : "https://is1-ssl.mzstatic.com/image/thumb/AMCArtistImages211/v4/e2/9c/08/e29c08b5-d4b3-2c6d-bc3a-824763b2d601/ami-identity-a4c497d4057410b125a9a615cf51bfe5-2026-07-28T22-25-05.426Z_cropped.png/{w}x{h}bb.jpg",
     "country" : {
-      "en" : "Usa",
-      "fr" : "Usa"
+      "en" : "United States",
+      "fr" : "États-Unis"
     },
     "dayId" : "2027-06-19",
     "genreFamily" : "alternative-nu-prog",
@@ -5324,8 +5324,8 @@
     "appleMusicID" : "4472006",
     "artworkURL" : "https://is1-ssl.mzstatic.com/image/thumb/AMCArtistImages221/v4/20/f7/11/20f71128-35a9-40e0-2159-c4ab4cff82c9/file_cropped.png/{w}x{h}bb.jpg",
     "country" : {
-      "en" : "Usa",
-      "fr" : "Usa"
+      "en" : "United States",
+      "fr" : "États-Unis"
     },
     "dayId" : "2027-06-17",
     "genreFamily" : "hardcore-metalcore",
@@ -5363,7 +5363,7 @@
     "artworkURL" : "https://is1-ssl.mzstatic.com/image/thumb/Music124/v4/93/62/e7/9362e781-7441-ddfa-216f-994756a10f3f/mzi.huntcyra.jpg/{w}x{h}ac.jpg",
     "country" : {
       "en" : "Norway",
-      "fr" : "Norvege"
+      "fr" : "Norvège"
     },
     "dayId" : "2027-06-17",
     "genreFamily" : "experimental",
@@ -5381,7 +5381,7 @@
     "appleMusicID" : "3222127",
     "artworkURL" : "https://is1-ssl.mzstatic.com/image/thumb/Features125/v4/2c/4b/c2/2c4bc28b-a8b2-36ee-c4a0-e15704ec6182/mzl.zrdgnccz.jpg/{w}x{h}bb.jpg",
     "country" : {
-      "en" : "Uk",
+      "en" : "United Kingdom",
       "fr" : "Royaume-Uni"
     },
     "dayId" : "2027-06-19",
@@ -5426,7 +5426,7 @@
     "artworkURL" : "https://is1-ssl.mzstatic.com/image/thumb/AMCArtistImages221/v4/20/2f/90/202f9040-61c9-c0d3-c1a3-6defd4f614a4/ami-identity-7543635b3f8ea5c89c21865b53711e40-2025-02-25T11-54-32.743Z_cropped.png/{w}x{h}bb.jpg",
     "country" : {
       "en" : "Sweden",
-      "fr" : "Suede"
+      "fr" : "Suède"
     },
     "dayId" : "2027-06-19",
     "genreFamily" : "post",
@@ -5462,8 +5462,8 @@
     "appleMusicID" : "1365223816",
     "artworkURL" : "https://is1-ssl.mzstatic.com/image/thumb/Music/1e/f5/68/mzi.uuifbjyy.tif/{w}x{h}ac.jpg",
     "country" : {
-      "en" : "Usa",
-      "fr" : "Usa"
+      "en" : "United States",
+      "fr" : "États-Unis"
     },
     "dayId" : "2027-06-18",
     "genreFamily" : "thrash",
@@ -5481,8 +5481,8 @@
     "appleMusicID" : "1587275030",
     "artworkURL" : "https://is1-ssl.mzstatic.com/image/thumb/AMCArtistImages211/v4/6f/4c/d9/6f4cd978-47f7-fccb-465d-fd518985edd6/ami-identity-adb7e914239bac37c7f0c38aa9abeee7-2026-08-29T19-15-33.530Z_cropped.png/{w}x{h}bb.jpg",
     "country" : {
-      "en" : "Usa",
-      "fr" : "Usa"
+      "en" : "United States",
+      "fr" : "États-Unis"
     },
     "dayId" : "2027-06-19",
     "genreFamily" : "alternative-nu-prog",
@@ -5500,8 +5500,8 @@
     "appleMusicID" : "257946086",
     "artworkURL" : "https://is1-ssl.mzstatic.com/image/thumb/AMCArtistImages126/v4/20/fd/a4/20fda40a-3c62-f313-1223-9cdfbfad6038/ed64c3d4-26c3-438f-bbd2-99dfb3b4c3ad_ami-identity-d47437d9fc95a0daa51139e2f7e5c490-2023-12-11T21-21-42.590Z_cropped.png/{w}x{h}bb.jpg",
     "country" : {
-      "en" : "Usa",
-      "fr" : "Usa"
+      "en" : "United States",
+      "fr" : "États-Unis"
     },
     "dayId" : "2027-06-20",
     "genreFamily" : "death-grind",
@@ -5519,8 +5519,8 @@
     "appleMusicID" : "1600961795",
     "artworkURL" : "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/1e/ea/27/1eea27d8-264e-bff8-00a7-a2ce7691d1d0/artwork.jpg/{w}x{h}ac.jpg",
     "country" : {
-      "en" : "Usa",
-      "fr" : "Usa"
+      "en" : "United States",
+      "fr" : "États-Unis"
     },
     "dayId" : "2027-06-18",
     "genreFamily" : "thrash",
@@ -5538,8 +5538,8 @@
     "appleMusicID" : "6619661",
     "artworkURL" : "https://is1-ssl.mzstatic.com/image/thumb/Features115/v4/24/00/a6/2400a66f-0546-934b-a68d-4a84f97bb244/pr_source.png/{w}x{h}bb.jpg",
     "country" : {
-      "en" : "Usa",
-      "fr" : "Usa"
+      "en" : "United States",
+      "fr" : "États-Unis"
     },
     "dayId" : "2027-06-20",
     "genreFamily" : "hardcore-metalcore",
@@ -5557,8 +5557,8 @@
     "appleMusicID" : "122504771",
     "artworkURL" : "https://is1-ssl.mzstatic.com/image/thumb/Features126/v4/d6/ab/70/d6ab7092-683e-88fc-7c44-37ed35ee3802/mzl.hscjbvkg.jpg/{w}x{h}bb.jpg",
     "country" : {
-      "en" : "Usa",
-      "fr" : "Usa"
+      "en" : "United States",
+      "fr" : "États-Unis"
     },
     "dayId" : "2027-06-18",
     "genreFamily" : "hardcore-metalcore",
@@ -5577,7 +5577,7 @@
     "artworkURL" : "https://is1-ssl.mzstatic.com/image/thumb/Music126/v4/dd/ef/a0/ddefa0ea-e7cb-8124-a84d-817278e73936/pr_source.png/{w}x{h}bb.jpg",
     "country" : {
       "en" : "Sweden",
-      "fr" : "Suede"
+      "fr" : "Suède"
     },
     "dayId" : "2027-06-20",
     "genreFamily" : "black-metal",
@@ -5614,7 +5614,7 @@
     "appleMusicID" : "1216861773",
     "artworkURL" : "https://is1-ssl.mzstatic.com/image/thumb/AMCArtistImages211/v4/32/89/14/328914af-ed64-40f9-fb66-454a2b1fa8cc/ami_U003aidentity_U003a110d4e67b6430178064c3237c0a12628-2026-09-24T17-22-08.575Z_cropped.png/{w}x{h}bb.jpg",
     "country" : {
-      "en" : "Uk",
+      "en" : "United Kingdom",
       "fr" : "Royaume-Uni"
     },
     "dayId" : "2027-06-20",
@@ -5690,8 +5690,8 @@
     "appleMusicID" : "1759775409",
     "artworkURL" : "https://is1-ssl.mzstatic.com/image/thumb/AMCArtistImages221/v4/4f/c7/02/4fc7024e-2fb1-f737-5f6e-3e45c4d3b582/ami_U003aidentity_U003af05fd297c7d43639bf4aefe0e1bf8086-2026-09-17T21-21-42.686Z_cropped.png/{w}x{h}bb.jpg",
     "country" : {
-      "en" : "Usa",
-      "fr" : "Usa"
+      "en" : "United States",
+      "fr" : "États-Unis"
     },
     "dayId" : "2027-06-19",
     "genreFamily" : "hardcore-metalcore",
@@ -5709,8 +5709,8 @@
     "appleMusicID" : "39276097",
     "artworkURL" : "https://is1-ssl.mzstatic.com/image/thumb/AMCArtistImages211/v4/74/b8/65/74b86566-14f4-2e07-f923-111d692e6e6b/ami-identity-3ad8d1d155e237b4c51e7bd00333c5ab-2025-01-17T19-59-28.739Z_cropped.png/{w}x{h}bb.jpg",
     "country" : {
-      "en" : "Usa",
-      "fr" : "Usa"
+      "en" : "United States",
+      "fr" : "États-Unis"
     },
     "dayId" : "2027-06-18",
     "genreFamily" : "doom-stoner-sludge",
@@ -5747,8 +5747,8 @@
     "appleMusicID" : "48262123",
     "artworkURL" : "https://is1-ssl.mzstatic.com/image/thumb/Music125/v4/48/44/44/484444ba-80d4-06b9-de8a-142f19fea8b9/dj.boaezjcq.jpg/{w}x{h}ac.jpg",
     "country" : {
-      "en" : "Usa",
-      "fr" : "Usa"
+      "en" : "United States",
+      "fr" : "États-Unis"
     },
     "dayId" : "2027-06-19",
     "genreFamily" : "hardcore-metalcore",
@@ -5766,7 +5766,7 @@
     "appleMusicID" : "1550307464",
     "artworkURL" : "https://is1-ssl.mzstatic.com/image/thumb/AMCArtistImages221/v4/ef/92/7e/ef927ecc-5a01-ae95-63e9-68913cef04a4/ami-identity-3ac1e3b1baa47272d1833ac67c183be5-2025-06-04T12-18-13.577Z_cropped.png/{w}x{h}bb.jpg",
     "country" : {
-      "en" : "Uk",
+      "en" : "United Kingdom",
       "fr" : "Royaume-Uni"
     },
     "dayId" : "2027-06-17",
