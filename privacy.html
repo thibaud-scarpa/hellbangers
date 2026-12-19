@@ -62,7 +62,16 @@
   table { width: 100%; border-collapse: collapse; font-size: 15px; }
   th, td { text-align: left; vertical-align: top; padding: 10px 12px 10px 0; border-bottom: 1px solid var(--line); }
   th { color: var(--muted); font-weight: 600; }
-  td:first-child { font-weight: 600; white-space: nowrap; }
+  td:first-child { font-weight: 600; }
+  @media (max-width: 600px) {
+    thead { display: none; }
+    table, tbody, tr, td { display: block; width: 100%; }
+    tr { background: var(--surface); border-radius: 12px; padding: 12px 14px; margin-bottom: 10px; }
+    td { border: 0; padding: 2px 0; }
+    td:first-child { font-size: 17px; margin-bottom: 4px; }
+    td[data-label]::before { content: attr(data-label) " : "; color: var(--muted); }
+    article[lang="en"] td[data-label]::before { content: attr(data-label) ": "; }
+  }
   hr { border: 0; border-top: 1px solid var(--line); margin: 64px 0 0; }
   footer { color: var(--muted); font-size: 14px; margin-top: 48px; }
 </style>
@@ -99,9 +108,9 @@
     <table>
       <thead><tr><th scope="col">Service</th><th scope="col">Ce qui est envoyé</th><th scope="col">Pourquoi</th></tr></thead>
       <tbody>
-        <tr><td>GitHub</td><td>Rien vous concernant</td><td>Télécharger le line-up et les horaires, publiés dans un dépôt public</td></tr>
-        <tr><td>Apple Music</td><td>Les requêtes au catalogue et, à votre demande, la création de playlists</td><td>Visuels, titres, albums et extraits ; écoute et playlists si vous autorisez l'accès</td></tr>
-        <tr><td>Relais HellBangers (Cloudflare)</td><td>L'identifiant du groupe affiché et un identifiant d'installation tiré au hasard</td><td>Afficher les setlists du groupe</td></tr>
+        <tr><td>GitHub</td><td data-label="Ce qui est envoyé">Rien vous concernant</td><td data-label="Pourquoi">Télécharger le line-up et les horaires, publiés dans un dépôt public</td></tr>
+        <tr><td>Apple Music</td><td data-label="Ce qui est envoyé">Les requêtes au catalogue et, à votre demande, la création de playlists</td><td data-label="Pourquoi">Visuels, titres, albums et extraits ; écoute et playlists si vous autorisez l'accès</td></tr>
+        <tr><td>Relais HellBangers (Cloudflare)</td><td data-label="Ce qui est envoyé">L'identifiant du groupe affiché et un identifiant d'installation tiré au hasard</td><td data-label="Pourquoi">Afficher les setlists du groupe</td></tr>
       </tbody>
     </table>
   </div>
@@ -168,9 +177,9 @@
     <table>
       <thead><tr><th scope="col">Service</th><th scope="col">What is sent</th><th scope="col">Why</th></tr></thead>
       <tbody>
-        <tr><td>GitHub</td><td>Nothing about you</td><td>Download the line-up and set times, published in a public repository</td></tr>
-        <tr><td>Apple Music</td><td>Catalogue requests and, when you ask, playlist creation</td><td>Artwork, tracks, albums and previews; listening and playlists if you allow access</td></tr>
-        <tr><td>HellBangers relay (Cloudflare)</td><td>The ID of the band you're viewing and a random installation ID</td><td>Show the band's setlists</td></tr>
+        <tr><td>GitHub</td><td data-label="What is sent">Nothing about you</td><td data-label="Why">Download the line-up and set times, published in a public repository</td></tr>
+        <tr><td>Apple Music</td><td data-label="What is sent">Catalogue requests and, when you ask, playlist creation</td><td data-label="Why">Artwork, tracks, albums and previews; listening and playlists if you allow access</td></tr>
+        <tr><td>HellBangers relay (Cloudflare)</td><td data-label="What is sent">The ID of the band you're viewing and a random installation ID</td><td data-label="Why">Show the band's setlists</td></tr>
       </tbody>
     </table>
   </div>
