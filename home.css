@@ -70,24 +70,6 @@ a:focus-visible { outline: 2px solid var(--ember); outline-offset: 3px; }
 .shot figcaption { color: var(--dim); font-size: 13px; margin-top: 12px; }
 .hero .shot { max-width: 340px; justify-self: end; width: 100%; }
 
-/* Affiche : le principe de l'app (vos groupes en rouge) */
-.bill { border-top: 1px solid var(--rule); border-bottom: 1px solid var(--rule); padding: clamp(40px, 6vw, 72px) 0; text-align: center; }
-.bill ul { list-style: none; margin: 0; padding: 0; }
-.bill li { color: var(--faint); }
-.bill li span + span::before { content: " · "; color: var(--faint); }
-.bill .r1 { font-size: clamp(36px, 6.4vw, 92px); }
-.bill .r2 { font-size: clamp(30px, 5.6vw, 78px); margin-top: .12em; }
-.bill .r3 { font-size: clamp(22px, 3.9vw, 54px); margin-top: .16em; }
-.bill .pick { color: var(--ember); }
-.bill p { margin: 28px 0 0; color: var(--dim); font-size: 15px; }
-
-/* Chiffres */
-.figures { display: grid; grid-template-columns: repeat(4, 1fr); border-bottom: 1px solid var(--rule); }
-.figures div { padding: 32px var(--gutter) 36px 0; }
-.figures div + div { border-left: 1px solid var(--rule); padding-left: 24px; }
-.figures strong { display: block; font-size: clamp(56px, 7vw, 96px); }
-.figures span { color: var(--dim); font-size: 15px; }
-
 /* Running order des fonctions */
 .order { padding: clamp(64px, 9vw, 120px) 0 0; }
 .order > .wrap > h2 { font-size: clamp(48px, 8vw, 112px); }
@@ -125,8 +107,5 @@ footer p { margin: 12px 0 0; flex-basis: 100%; }
   .hero .shot { justify-self: start; max-width: 300px; }
   .slot { grid-template-columns: 1fr; gap: 32px; }
   .slot .shot { max-width: 300px; }
-  .figures { grid-template-columns: repeat(2, 1fr); }
-  .figures div:nth-child(3) { border-left: 0; padding-left: 0; border-top: 1px solid var(--rule); }
-  .figures div:nth-child(4) { border-top: 1px solid var(--rule); }
   .notes { grid-template-columns: 1fr; gap: 40px; }
 }
